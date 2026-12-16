@@ -92,25 +92,13 @@ PublicRoof -->
     extrude(0.6)
     color("#c7bfa8")
 
-// ---------------- 墙面：按层高分带（下段墙裙 + 上段窗带） ----------------
-WallRes --> split(y) { ~(height_m / max(floors, 1)) : BandRes }*
-WallCom --> split(y) { ~(height_m / max(floors, 1)) : BandCom }*
-WallInd --> split(y) { ~(height_m / max(floors, 1)) : BandInd }*
-WallPub --> split(y) { ~(height_m / max(floors, 1)) : BandPub }*
-
-BandRes --> split(y) { 0.52 : SpandrelRes | 0.48 : WinRes }
-BandCom --> split(y) { 0.45 : SpandrelCom | 0.55 : WinCom }
-BandInd --> split(y) { 0.68 : SpandrelInd | 0.32 : WinInd }
-BandPub --> split(y) { 0.55 : SpandrelPub | 0.45 : WinPub }
-
-SpandrelRes --> color("#c9cdd4")
-WinRes --> color("#8494a8")
-SpandrelCom --> color("#b9c6d6")
-WinCom --> color("#5f7f9e")
-SpandrelInd --> color("#cdd2c9")
-WinInd --> color("#9fb0bd")
-SpandrelPub --> color("#d6cfc0")
-WinPub --> color("#93a3b3")
+// ---------------- 墙面：立面贴图 ----------------
+// 贴图 1024x1024 可平铺；每张覆盖的楼层数不同，按层高换算贴图高度（scope.y = 墙高）
+// residential ≈ 1 层 / civic ≈ 2 层 / industrial ≈ 4 层 / commercial ≈ 5 层幕墙网格
+WallRes --> setupProjection(0, scope.xy, (height_m / max(floors, 1)), (height_m / max(floors, 1))) projectUV(0) texture("facades/facade_residential_tile.png")
+WallPub --> setupProjection(0, scope.xy, 2 * (height_m / max(floors, 1)), 2 * (height_m / max(floors, 1))) projectUV(0) texture("facades/facade_civic_tile.png")
+WallInd --> setupProjection(0, scope.xy, 4 * (height_m / max(floors, 1)), 4 * (height_m / max(floors, 1))) projectUV(0) texture("facades/facade_industrial_tile.png")
+WallCom --> setupProjection(0, scope.xy, 5 * (height_m / max(floors, 1)), 5 * (height_m / max(floors, 1))) projectUV(0) texture("facades/facade_commercial_tile.png")
 
 // ---------------- 通用面处理 ----------------
 Bottom --> color("#8a8f96")

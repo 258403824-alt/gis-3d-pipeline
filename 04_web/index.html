@@ -15,6 +15,9 @@
   }
   #hud b { color: #1B3A5C; }
   #hud .tip { color: #8A94A0; font-size: 11px; }
+  #hud .kv { display: flex; justify-content: space-between; gap: 14px; white-space: nowrap; }
+  #hud .kv span { color: #8A94A0; }
+  #hud .sep { height: 1px; background: #E4E8ED; margin: 6px 0; }
   #legend {
     position: absolute; left: 12px; bottom: 12px; z-index: 9;
     background: rgba(255,255,255,.94); border-left: 3px solid #1B3A5C;
@@ -46,7 +49,7 @@
   <div class="row"><i class="sw" style="background:#b9c6d6"></i>商业（C）</div>
   <div class="row"><i class="sw" style="background:#cdd2c9"></i>工业（I）</div>
   <div class="row"><i class="sw" style="background:#d6cfc0"></i>公共（P）</div>
-  <div class="tip">每栋基底 0.25 m 台座；立面按层高分带（下墙裙、上窗带）；上午光照 + 阴影</div>
+  <div class="tip">每栋基底 0.25 m 台座；立面四类贴图（按层高平铺）；上午光照 + 阴影</div>
 </div>
 <div id="err"></div>
 
@@ -125,11 +128,28 @@ function showBuilding(b, lon, lat) {
                     lon.toFixed(6) + ', ' + lat.toFixed(6) + '</span>';
     return;
   }
-  hud.innerHTML = '<b>建筑属性</b><br>' +
-    '编号 <b>' + b.id + '</b><br>' +
-    '用地 ' + b.use_type + '（' + b.use_code + '）<br>' +
-    '层数 ' + b.floors + '｜高度 ' + b.height_m + ' m<br>' +
-    '基底 ' + b.footprint_area_m2 + ' m²｜容积率 ' + b.far + '<br>' +
+  const num = n => Number(n).toLocaleString('zh-CN');
+  const kv = (k, v) => (v === undefined || v === null || v === '') ? '' :
+    '<div class="kv"><span>' + k + '</span><b>' + v + '</b></div>';
+  hud.innerHTML =
+    '<b>' + (b.name || b.id) + '</b><div class="tip">编号 ' + b.id + ' · ' + b.use_type + '（' + b.use_code + '）</div>' +
+    '<div class="sep"></div>' +
+    kv('用途', b.usage) +
+    kv('层数 / 层高', b.floors + ' 层' + (b.floor_height_m ? ' / ' + b.floor_height_m + ' m' : '')) +
+    kv('建筑高度', b.height_m + ' m' + (b.height_class ? '（' + b.height_class + '）' : '')) +
+    kv('基底面积', num(b.footprint_area_m2) + ' m²') +
+    kv('总建筑面积', b.gfa_m2 ? num(b.gfa_m2) + ' m²' : '') +
+    kv('容积率', b.far) +
+    kv('绿地率', b.green_ratio_pct != null ? b.green_ratio_pct + ' %' : '') +
+    kv('机动车位', b.parking_spots != null ? num(b.parking_spots) + ' 个' : '') +
+    '<div class="sep"></div>' +
+    kv('结构形式', b.structure) +
+    kv('耐火等级', b.fire_resistance) +
+    kv('建成年份', b.built_year) +
+    kv('产权年限', b.land_tenure_years ? b.land_tenure_years + ' 年' : '') +
+    kv('状态', b.status) +
+    kv('地址', b.address) +
+    '<div class="sep"></div>' +
     '<span class="tip">点击处 ' + lon.toFixed(6) + ', ' + lat.toFixed(6) + '</span>';
 }
 

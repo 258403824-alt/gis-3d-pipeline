@@ -44,12 +44,11 @@
       "industrial_shed": "offset(-2) → extrude → comp(f){top: roofGable(14) | side:墙}",
       "public_block": "offset(-4) → extrude → comp(f){top: offset(1.0) 外挑 + extrude(0.6)}"
     },
-    "验收": "05_qa/inspect_glb.py：73508 三角 / 15 材质 / 包围盒 Y 0~64.8（含台座与逐层分带）；工业屋面 800 个斜面三角",
+    "验收": "05_qa/inspect_glb.py：52908 三角 / 12 材质（5 个带贴图）/ 4 张 1024² 贴图 / 包围盒 Y 0~64.8",
     "第三版新增": [
-      "基底 0.25 m 台座（Footprint → extrude(0.25) → comp(f){top: Site|side: Curb}）",
-      "立面按 height_m/floors 逐层 split(y) 分带：下段墙裙 + 上段窗带（窗色 R#8494a8 C#5f7f9e I#9fb0bd P#93a3b3）",
-      "CGA 里 case 只能做规则的整个 body：前面加了 offset() 就走 else（Footprint→offset→case 编译失败静默回退 400 面）",
-      "注意：offset(正数) 会翻转向量方向，后续 extrude 变成向下——所以台座用 extrude(0.25) 直接从原基底起，不做正向 offset"
+      "基底 0.25 m 台座：Footprint → extrude(0.25) → comp(f){top: Site | side: Curb}（不做 offset(正数)，它会翻向量让 extrude 朝下）",
+      "立面四类贴图：setupProjection(0, scope.xy, N*(height_m/floors), N*(height_m/floors)) projectUV(0) texture(\"facades/xxx.png\")；N：居住 1 / 公共 2 / 工业 4 / 商业 5 层",
+      "CityEngine 的 texture() 路径相对工程 assets/ 目录（demo_b/assets/...），不是规则文件目录；找不到时 glb 里会出现 4 KB 的 unknowntexture.png"
     ]
   }
 }

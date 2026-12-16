@@ -17,7 +17,20 @@
   "center": [
    114.030002,
    22.529997
-  ]
+  ],
+  "name": "紫荆家园5栋",
+  "usage": "人才公寓",
+  "built_year": 2005,
+  "structure": "剪力墙结构",
+  "height_class": "多层",
+  "floor_height_m": 3.0,
+  "gfa_m2": 12500.0,
+  "land_tenure_years": 70,
+  "green_ratio_pct": 26,
+  "parking_spots": 75,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 二 路 141 号"
  },
  {
   "id": "P0002",
@@ -37,7 +50,20 @@
   "center": [
    114.031009,
    22.529962
-  ]
+  ],
+  "name": "欣达科技园4号仓库",
+  "usage": "标准厂房",
+  "built_year": 2006,
+  "structure": "钢结构",
+  "height_class": "小高层",
+  "floor_height_m": 6.0,
+  "gfa_m2": 18000.0,
+  "land_tenure_years": 50,
+  "green_ratio_pct": 43,
+  "parking_spots": 108,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 五 路 8 号"
  },
  {
   "id": "P0003",
@@ -57,7 +83,20 @@
   "center": [
    114.032028,
    22.529961
-  ]
+  ],
+  "name": "香樟里11号楼",
+  "usage": "人才公寓",
+  "built_year": 1996,
+  "structure": "剪力墙结构",
+  "height_class": "多层",
+  "floor_height_m": 3.0,
+  "gfa_m2": 12500.0,
+  "land_tenure_years": 70,
+  "green_ratio_pct": 29,
+  "parking_spots": 75,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 八 路 103 号"
  },
  {
   "id": "P0004",
@@ -77,7 +116,20 @@
   "center": [
    114.03296,
    22.530019
-  ]
+  ],
+  "name": "荔园新村11号楼",
+  "usage": "人才公寓",
+  "built_year": 2002,
+  "structure": "剪力墙结构",
+  "height_class": "低层",
+  "floor_height_m": 3.0,
+  "gfa_m2": 4500.0,
+  "land_tenure_years": 70,
+  "green_ratio_pct": 32,
+  "parking_spots": 27,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 五 路 187 号"
  },
  {
   "id": "P0005",
@@ -97,7 +149,20 @@
   "center": [
    114.034041,
    22.529954
-  ]
+  ],
+  "name": "体育中心",
+  "usage": "医疗卫生",
+  "built_year": 2001,
+  "structure": "框架结构",
+  "height_class": "多层",
+  "floor_height_m": 4.5,
+  "gfa_m2": 4500.0,
+  "land_tenure_years": 50,
+  "green_ratio_pct": 38,
+  "parking_spots": 27,
+  "fire_resistance": "二级",
+  "status": "在建",
+  "address": "示范区 三 路 14 号"
  },
  {
   "id": "P0006",
@@ -117,7 +182,20 @@
   "center": [
    114.034951,
    22.530032
-  ]
+  ],
+  "name": "欣达科技园4号厂房",
+  "usage": "标准厂房",
+  "built_year": 2021,
+  "structure": "钢结构",
+  "height_class": "多层",
+  "floor_height_m": 6.0,
+  "gfa_m2": 4500.0,
+  "land_tenure_years": 50,
+  "green_ratio_pct": 34,
+  "parking_spots": 27,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 九 路 148 号"
  },
  {
   "id": "P0007",
@@ -137,7 +215,20 @@
   "center": [
    114.035984,
    22.529973
-  ]
+  ],
+  "name": "光电子产业园7号仓库",
+  "usage": "标准厂房",
+  "built_year": 1999,
+  "structure": "门式钢架",
+  "height_class": "小高层",
+  "floor_height_m": 6.0,
+  "gfa_m2": 8000.0,
+  "land_tenure_years": 50,
+  "green_ratio_pct": 34,
+  "parking_spots": 48,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 七 路 175 号"
  },
  {
   "id": "P0008",
@@ -157,7 +248,20 @@
   "center": [
    114.036971,
    22.529961
-  ]
+  ],
+  "name": "滨江花园2号楼",
+  "usage": "人才公寓",
+  "built_year": 2013,
+  "structure": "框架结构",
+  "height_class": "多层",
+  "floor_height_m": 3.0,
+  "gfa_m2": 8000.0,
+  "land_tenure_years": 70,
+  "green_ratio_pct": 32,
+  "parking_spots": 48,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 八 路 186 号"
  },
  {
   "id": "P0009",
@@ -177,7 +281,20 @@
   "center": [
    114.037956,
    22.530047
-  ]
+  ],
+  "name": "街道服务中心",
+  "usage": "行政服务",
+  "built_year": 1997,
+  "structure": "框架结构",
+  "height_class": "低层",
+  "floor_height_m": 4.5,
+  "gfa_m2": 2000.0,
+  "land_tenure_years": 50,
+  "green_ratio_pct": 44,
+  "parking_spots": 12,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 八 路 32 号"
  },
  {
   "id": "P0010",
@@ -197,7 +314,20 @@
   "center": [
    114.038976,
    22.530009
-  ]
+  ],
+  "name": "智造产业园5号仓库",
+  "usage": "仓储物流",
+  "built_year": 2017,
+  "structure": "门式钢架",
+  "height_class": "小高层",
+  "floor_height_m": 6.0,
+  "gfa_m2": 18000.0,
+  "land_tenure_years": 50,
+  "green_ratio_pct": 29,
+  "parking_spots": 108,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 八 路 125 号"
  },
  {
   "id": "P0011",
@@ -217,7 +347,20 @@
   "center": [
    114.040034,
    22.529957
-  ]
+  ],
+  "name": "滨江花园6号楼",
+  "usage": "安置房",
+  "built_year": 2019,
+  "structure": "框架结构",
+  "height_class": "多层",
+  "floor_height_m": 3.0,
+  "gfa_m2": 8000.0,
+  "land_tenure_years": 70,
+  "green_ratio_pct": 39,
+  "parking_spots": 48,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 九 路 98 号"
  },
  {
   "id": "P0012",
@@ -237,7 +380,20 @@
   "center": [
    114.041041,
    22.529993
-  ]
+  ],
+  "name": "翠竹苑9栋",
+  "usage": "安置房",
+  "built_year": 2009,
+  "structure": "剪力墙结构",
+  "height_class": "小高层",
+  "floor_height_m": 3.0,
+  "gfa_m2": 50000.0,
+  "land_tenure_years": 70,
+  "green_ratio_pct": 30,
+  "parking_spots": 300,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 三 路 121 号"
  },
  {
   "id": "P0013",
@@ -257,7 +413,20 @@
   "center": [
    114.042004,
    22.53003
-  ]
+  ],
+  "name": "欣达科技园4号厂房",
+  "usage": "标准厂房",
+  "built_year": 2013,
+  "structure": "钢结构",
+  "height_class": "多层",
+  "floor_height_m": 6.0,
+  "gfa_m2": 4500.0,
+  "land_tenure_years": 50,
+  "green_ratio_pct": 40,
+  "parking_spots": 27,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 二 路 32 号"
  },
  {
   "id": "P0014",
@@ -277,7 +446,20 @@
   "center": [
    114.042996,
    22.530017
-  ]
+  ],
+  "name": "万象城B座",
+  "usage": "购物中心",
+  "built_year": 1996,
+  "structure": "钢结构",
+  "height_class": "小高层",
+  "floor_height_m": 4.2,
+  "gfa_m2": 18000.0,
+  "land_tenure_years": 40,
+  "green_ratio_pct": 32,
+  "parking_spots": 108,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 九 路 176 号"
  },
  {
   "id": "P0015",
@@ -297,7 +479,20 @@
   "center": [
    114.04402,
    22.530002
-  ]
+  ],
+  "name": "欣达科技园8号厂房",
+  "usage": "仓储物流",
+  "built_year": 1997,
+  "structure": "钢结构",
+  "height_class": "多层",
+  "floor_height_m": 6.0,
+  "gfa_m2": 4500.0,
+  "land_tenure_years": 50,
+  "green_ratio_pct": 29,
+  "parking_spots": 27,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 三 路 8 号"
  },
  {
   "id": "P0016",
@@ -317,7 +512,20 @@
   "center": [
    114.04501,
    22.529976
-  ]
+  ],
+  "name": "星河金融中心C座",
+  "usage": "甲级写字楼",
+  "built_year": 1996,
+  "structure": "钢结构",
+  "height_class": "高层",
+  "floor_height_m": 4.2,
+  "gfa_m2": 89600.0,
+  "land_tenure_years": 40,
+  "green_ratio_pct": 34,
+  "parking_spots": 538,
+  "fire_resistance": "一级",
+  "status": "已建成",
+  "address": "示范区 九 路 190 号"
  },
  {
   "id": "P0017",
@@ -337,7 +545,20 @@
   "center": [
    114.045999,
    22.529985
-  ]
+  ],
+  "name": "星河金融中心A座",
+  "usage": "购物中心",
+  "built_year": 2013,
+  "structure": "钢结构",
+  "height_class": "高层",
+  "floor_height_m": 4.2,
+  "gfa_m2": 89600.0,
+  "land_tenure_years": 40,
+  "green_ratio_pct": 34,
+  "parking_spots": 538,
+  "fire_resistance": "一级",
+  "status": "已建成",
+  "address": "示范区 八 路 112 号"
  },
  {
   "id": "P0018",
@@ -357,7 +578,20 @@
   "center": [
    114.047004,
    22.529995
-  ]
+  ],
+  "name": "图书馆",
+  "usage": "教育设施",
+  "built_year": 2010,
+  "structure": "框架结构",
+  "height_class": "多层",
+  "floor_height_m": 4.5,
+  "gfa_m2": 4500.0,
+  "land_tenure_years": 50,
+  "green_ratio_pct": 29,
+  "parking_spots": 27,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 八 路 121 号"
  },
  {
   "id": "P0019",
@@ -377,7 +611,20 @@
   "center": [
    114.047973,
    22.529959
-  ]
+  ],
+  "name": "梧桐公寓8栋",
+  "usage": "人才公寓",
+  "built_year": 2013,
+  "structure": "框架结构",
+  "height_class": "小高层",
+  "floor_height_m": 3.0,
+  "gfa_m2": 50000.0,
+  "land_tenure_years": 70,
+  "green_ratio_pct": 44,
+  "parking_spots": 300,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 二 路 100 号"
  },
  {
   "id": "P0020",
@@ -397,7 +644,20 @@
   "center": [
    114.04897,
    22.52996
-  ]
+  ],
+  "name": "梧桐公寓12栋",
+  "usage": "安置房",
+  "built_year": 1996,
+  "structure": "框架结构",
+  "height_class": "多层",
+  "floor_height_m": 3.0,
+  "gfa_m2": 8000.0,
+  "land_tenure_years": 70,
+  "green_ratio_pct": 45,
+  "parking_spots": 48,
+  "fire_resistance": "二级",
+  "status": "在建",
+  "address": "示范区 三 路 108 号"
  },
  {
   "id": "P0021",
@@ -417,7 +677,20 @@
   "center": [
    114.03002,
    22.532019
-  ]
+  ],
+  "name": "第一中学",
+  "usage": "医疗卫生",
+  "built_year": 2016,
+  "structure": "框架结构",
+  "height_class": "多层",
+  "floor_height_m": 4.5,
+  "gfa_m2": 4500.0,
+  "land_tenure_years": 50,
+  "green_ratio_pct": 40,
+  "parking_spots": 27,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 五 路 174 号"
  },
  {
   "id": "P0022",
@@ -437,7 +710,20 @@
   "center": [
    114.030959,
    22.53195
-  ]
+  ],
+  "name": "财富中心A座",
+  "usage": "甲级写字楼",
+  "built_year": 2018,
+  "structure": "钢结构",
+  "height_class": "高层",
+  "floor_height_m": 4.2,
+  "gfa_m2": 89600.0,
+  "land_tenure_years": 40,
+  "green_ratio_pct": 30,
+  "parking_spots": 538,
+  "fire_resistance": "一级",
+  "status": "已建成",
+  "address": "示范区 四 路 70 号"
  },
  {
   "id": "P0023",
@@ -457,7 +743,20 @@
   "center": [
    114.032029,
    22.531962
-  ]
+  ],
+  "name": "中环广场A座",
+  "usage": "酒店式公寓",
+  "built_year": 2017,
+  "structure": "框架-核心筒",
+  "height_class": "小高层",
+  "floor_height_m": 4.2,
+  "gfa_m2": 40500.0,
+  "land_tenure_years": 40,
+  "green_ratio_pct": 40,
+  "parking_spots": 243,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 五 路 127 号"
  },
  {
   "id": "P0024",
@@ -477,7 +776,20 @@
   "center": [
    114.032974,
    22.531959
-  ]
+  ],
+  "name": "欣达科技园8号仓库",
+  "usage": "仓储物流",
+  "built_year": 2016,
+  "structure": "钢结构",
+  "height_class": "小高层",
+  "floor_height_m": 6.0,
+  "gfa_m2": 12500.0,
+  "land_tenure_years": 50,
+  "green_ratio_pct": 44,
+  "parking_spots": 75,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 一 路 168 号"
  },
  {
   "id": "P0025",
@@ -497,7 +809,20 @@
   "center": [
    114.033973,
    22.53196
-  ]
+  ],
+  "name": "金桂园10号楼",
+  "usage": "普通住宅",
+  "built_year": 2006,
+  "structure": "框架结构",
+  "height_class": "小高层",
+  "floor_height_m": 3.0,
+  "gfa_m2": 32000.0,
+  "land_tenure_years": 70,
+  "green_ratio_pct": 40,
+  "parking_spots": 192,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 三 路 142 号"
  },
  {
   "id": "P0026",
@@ -517,7 +842,20 @@
   "center": [
    114.035042,
    22.531995
-  ]
+  ],
+  "name": "欣达科技园8号厂房",
+  "usage": "仓储物流",
+  "built_year": 2024,
+  "structure": "钢结构",
+  "height_class": "小高层",
+  "floor_height_m": 6.0,
+  "gfa_m2": 12500.0,
+  "land_tenure_years": 50,
+  "green_ratio_pct": 44,
+  "parking_spots": 75,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 九 路 108 号"
  },
  {
   "id": "P0027",
@@ -537,7 +875,20 @@
   "center": [
    114.036035,
    22.531993
-  ]
+  ],
+  "name": "香樟里3栋",
+  "usage": "安置房",
+  "built_year": 2021,
+  "structure": "剪力墙结构",
+  "height_class": "多层",
+  "floor_height_m": 3.0,
+  "gfa_m2": 12500.0,
+  "land_tenure_years": 70,
+  "green_ratio_pct": 30,
+  "parking_spots": 75,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 六 路 167 号"
  },
  {
   "id": "P0028",
@@ -557,7 +908,20 @@
   "center": [
    114.036992,
    22.532039
-  ]
+  ],
+  "name": "欣达科技园8号厂房",
+  "usage": "仓储物流",
+  "built_year": 2023,
+  "structure": "钢结构",
+  "height_class": "小高层",
+  "floor_height_m": 6.0,
+  "gfa_m2": 18000.0,
+  "land_tenure_years": 50,
+  "green_ratio_pct": 35,
+  "parking_spots": 108,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 四 路 108 号"
  },
  {
   "id": "P0029",
@@ -577,7 +941,20 @@
   "center": [
    114.038024,
    22.531974
-  ]
+  ],
+  "name": "联东产业园6号仓库",
+  "usage": "研发车间",
+  "built_year": 1997,
+  "structure": "钢结构",
+  "height_class": "小高层",
+  "floor_height_m": 6.0,
+  "gfa_m2": 18000.0,
+  "land_tenure_years": 50,
+  "green_ratio_pct": 30,
+  "parking_spots": 108,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 四 路 150 号"
  },
  {
   "id": "P0030",
@@ -597,7 +974,20 @@
   "center": [
    114.039036,
    22.532038
-  ]
+  ],
+  "name": "图书馆",
+  "usage": "文化体育",
+  "built_year": 2002,
+  "structure": "框架结构",
+  "height_class": "多层",
+  "floor_height_m": 4.5,
+  "gfa_m2": 8000.0,
+  "land_tenure_years": 50,
+  "green_ratio_pct": 29,
+  "parking_spots": 48,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 四 路 111 号"
  },
  {
   "id": "P0031",
@@ -617,7 +1007,20 @@
   "center": [
    114.039965,
    22.531979
-  ]
+  ],
+  "name": "天汇国际C座",
+  "usage": "甲级写字楼",
+  "built_year": 2017,
+  "structure": "钢结构",
+  "height_class": "小高层",
+  "floor_height_m": 4.2,
+  "gfa_m2": 40500.0,
+  "land_tenure_years": 40,
+  "green_ratio_pct": 36,
+  "parking_spots": 243,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 二 路 98 号"
  },
  {
   "id": "P0032",
@@ -637,7 +1040,20 @@
   "center": [
    114.040981,
    22.532
-  ]
+  ],
+  "name": "中环广场C座",
+  "usage": "商业综合体",
+  "built_year": 2007,
+  "structure": "框架-核心筒",
+  "height_class": "小高层",
+  "floor_height_m": 4.2,
+  "gfa_m2": 18000.0,
+  "land_tenure_years": 40,
+  "green_ratio_pct": 33,
+  "parking_spots": 108,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 一 路 45 号"
  },
  {
   "id": "P0033",
@@ -657,7 +1073,20 @@
   "center": [
    114.041987,
    22.532036
-  ]
+  ],
+  "name": "星河金融中心C座",
+  "usage": "商业综合体",
+  "built_year": 2007,
+  "structure": "框架-核心筒",
+  "height_class": "小高层",
+  "floor_height_m": 4.2,
+  "gfa_m2": 24500.0,
+  "land_tenure_years": 40,
+  "green_ratio_pct": 27,
+  "parking_spots": 147,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 七 路 173 号"
  },
  {
   "id": "P0034",
@@ -677,7 +1106,20 @@
   "center": [
    114.042987,
    22.531976
-  ]
+  ],
+  "name": "梧桐公寓12号楼",
+  "usage": "安置房",
+  "built_year": 2003,
+  "structure": "框架结构",
+  "height_class": "小高层",
+  "floor_height_m": 3.0,
+  "gfa_m2": 32000.0,
+  "land_tenure_years": 70,
+  "green_ratio_pct": 45,
+  "parking_spots": 192,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 三 路 52 号"
  },
  {
   "id": "P0035",
@@ -697,7 +1139,20 @@
   "center": [
    114.04397,
    22.532043
-  ]
+  ],
+  "name": "第一中学",
+  "usage": "行政服务",
+  "built_year": 2001,
+  "structure": "框架结构",
+  "height_class": "小高层",
+  "floor_height_m": 4.5,
+  "gfa_m2": 24500.0,
+  "land_tenure_years": 50,
+  "green_ratio_pct": 40,
+  "parking_spots": 147,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 六 路 116 号"
  },
  {
   "id": "P0036",
@@ -717,7 +1172,20 @@
   "center": [
    114.044961,
    22.531987
-  ]
+  ],
+  "name": "中环广场A座",
+  "usage": "酒店式公寓",
+  "built_year": 2013,
+  "structure": "框架-核心筒",
+  "height_class": "小高层",
+  "floor_height_m": 4.2,
+  "gfa_m2": 40500.0,
+  "land_tenure_years": 40,
+  "green_ratio_pct": 26,
+  "parking_spots": 243,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 四 路 155 号"
  },
  {
   "id": "P0037",
@@ -737,7 +1205,20 @@
   "center": [
    114.045983,
    22.531973
-  ]
+  ],
+  "name": "街道服务中心",
+  "usage": "教育设施",
+  "built_year": 1998,
+  "structure": "框架结构",
+  "height_class": "小高层",
+  "floor_height_m": 4.5,
+  "gfa_m2": 18000.0,
+  "land_tenure_years": 50,
+  "green_ratio_pct": 30,
+  "parking_spots": 108,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 八 路 165 号"
  },
  {
   "id": "P0038",
@@ -757,7 +1238,20 @@
   "center": [
    114.046966,
    22.532013
-  ]
+  ],
+  "name": "荔园新村7号楼",
+  "usage": "普通住宅",
+  "built_year": 2021,
+  "structure": "剪力墙结构",
+  "height_class": "小高层",
+  "floor_height_m": 3.0,
+  "gfa_m2": 50000.0,
+  "land_tenure_years": 70,
+  "green_ratio_pct": 31,
+  "parking_spots": 300,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 二 路 163 号"
  },
  {
   "id": "P0039",
@@ -777,7 +1271,20 @@
   "center": [
    114.047951,
    22.532044
-  ]
+  ],
+  "name": "实验小学",
+  "usage": "医疗卫生",
+  "built_year": 2011,
+  "structure": "框架结构",
+  "height_class": "多层",
+  "floor_height_m": 4.5,
+  "gfa_m2": 12500.0,
+  "land_tenure_years": 50,
+  "green_ratio_pct": 32,
+  "parking_spots": 75,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 八 路 50 号"
  },
  {
   "id": "P0040",
@@ -797,7 +1304,20 @@
   "center": [
    114.048996,
    22.531977
-  ]
+  ],
+  "name": "银座大厦A座",
+  "usage": "商业综合体",
+  "built_year": 2007,
+  "structure": "框架-核心筒",
+  "height_class": "小高层",
+  "floor_height_m": 4.2,
+  "gfa_m2": 32000.0,
+  "land_tenure_years": 40,
+  "green_ratio_pct": 38,
+  "parking_spots": 192,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 二 路 149 号"
  },
  {
   "id": "P0041",
@@ -817,7 +1337,20 @@
   "center": [
    114.030022,
    22.533954
-  ]
+  ],
+  "name": "中环广场B座",
+  "usage": "甲级写字楼",
+  "built_year": 2004,
+  "structure": "钢结构",
+  "height_class": "小高层",
+  "floor_height_m": 4.2,
+  "gfa_m2": 32000.0,
+  "land_tenure_years": 40,
+  "green_ratio_pct": 40,
+  "parking_spots": 192,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 二 路 166 号"
  },
  {
   "id": "P0042",
@@ -837,7 +1370,20 @@
   "center": [
    114.030951,
    22.533958
-  ]
+  ],
+  "name": "香樟里3号楼",
+  "usage": "安置房",
+  "built_year": 2018,
+  "structure": "剪力墙结构",
+  "height_class": "多层",
+  "floor_height_m": 3.0,
+  "gfa_m2": 12500.0,
+  "land_tenure_years": 70,
+  "green_ratio_pct": 42,
+  "parking_spots": 75,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 六 路 31 号"
  },
  {
   "id": "P0043",
@@ -857,7 +1403,20 @@
   "center": [
    114.031968,
    22.533974
-  ]
+  ],
+  "name": "金桂园2号楼",
+  "usage": "人才公寓",
+  "built_year": 1996,
+  "structure": "框架结构",
+  "height_class": "小高层",
+  "floor_height_m": 3.0,
+  "gfa_m2": 40500.0,
+  "land_tenure_years": 70,
+  "green_ratio_pct": 38,
+  "parking_spots": 243,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 五 路 94 号"
  },
  {
   "id": "P0044",
@@ -877,7 +1436,20 @@
   "center": [
    114.032958,
    22.534048
-  ]
+  ],
+  "name": "荔园新村3号楼",
+  "usage": "安置房",
+  "built_year": 1999,
+  "structure": "剪力墙结构",
+  "height_class": "多层",
+  "floor_height_m": 3.0,
+  "gfa_m2": 24500.0,
+  "land_tenure_years": 70,
+  "green_ratio_pct": 33,
+  "parking_spots": 147,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 四 路 187 号"
  },
  {
   "id": "P0045",
@@ -897,7 +1469,20 @@
   "center": [
    114.034032,
    22.533969
-  ]
+  ],
+  "name": "香樟里11栋",
+  "usage": "人才公寓",
+  "built_year": 2007,
+  "structure": "剪力墙结构",
+  "height_class": "小高层",
+  "floor_height_m": 3.0,
+  "gfa_m2": 32000.0,
+  "land_tenure_years": 70,
+  "green_ratio_pct": 29,
+  "parking_spots": 192,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 五 路 191 号"
  },
  {
   "id": "P0046",
@@ -917,7 +1502,20 @@
   "center": [
    114.034987,
    22.534047
-  ]
+  ],
+  "name": "图书馆",
+  "usage": "文化体育",
+  "built_year": 2024,
+  "structure": "框架结构",
+  "height_class": "小高层",
+  "floor_height_m": 4.5,
+  "gfa_m2": 18000.0,
+  "land_tenure_years": 50,
+  "green_ratio_pct": 36,
+  "parking_spots": 108,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 二 路 107 号"
  },
  {
   "id": "P0047",
@@ -937,7 +1535,20 @@
   "center": [
    114.036035,
    22.534041
-  ]
+  ],
+  "name": "人民医院",
+  "usage": "文化体育",
+  "built_year": 2002,
+  "structure": "框架结构",
+  "height_class": "小高层",
+  "floor_height_m": 4.5,
+  "gfa_m2": 24500.0,
+  "land_tenure_years": 50,
+  "green_ratio_pct": 41,
+  "parking_spots": 147,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 八 路 183 号"
  },
  {
   "id": "P0048",
@@ -957,7 +1568,20 @@
   "center": [
    114.036968,
    22.534
-  ]
+  ],
+  "name": "梧桐公寓8号楼",
+  "usage": "人才公寓",
+  "built_year": 2001,
+  "structure": "框架结构",
+  "height_class": "多层",
+  "floor_height_m": 3.0,
+  "gfa_m2": 12500.0,
+  "land_tenure_years": 70,
+  "green_ratio_pct": 41,
+  "parking_spots": 75,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 六 路 60 号"
  },
  {
   "id": "P0049",
@@ -977,7 +1601,20 @@
   "center": [
    114.037991,
    22.533976
-  ]
+  ],
+  "name": "万象城C座",
+  "usage": "甲级写字楼",
+  "built_year": 2005,
+  "structure": "钢结构",
+  "height_class": "高层",
+  "floor_height_m": 4.2,
+  "gfa_m2": 83200.0,
+  "land_tenure_years": 40,
+  "green_ratio_pct": 25,
+  "parking_spots": 499,
+  "fire_resistance": "一级",
+  "status": "已建成",
+  "address": "示范区 六 路 186 号"
  },
  {
   "id": "P0050",
@@ -997,7 +1634,20 @@
   "center": [
    114.03901,
    22.533998
-  ]
+  ],
+  "name": "金桂园6号楼",
+  "usage": "安置房",
+  "built_year": 2005,
+  "structure": "框架结构",
+  "height_class": "低层",
+  "floor_height_m": 3.0,
+  "gfa_m2": 4500.0,
+  "land_tenure_years": 70,
+  "green_ratio_pct": 39,
+  "parking_spots": 27,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 五 路 126 号"
  },
  {
   "id": "P0051",
@@ -1017,7 +1667,20 @@
   "center": [
    114.040027,
    22.534019
-  ]
+  ],
+  "name": "中环广场B座",
+  "usage": "甲级写字楼",
+  "built_year": 2005,
+  "structure": "钢结构",
+  "height_class": "小高层",
+  "floor_height_m": 4.2,
+  "gfa_m2": 24500.0,
+  "land_tenure_years": 40,
+  "green_ratio_pct": 40,
+  "parking_spots": 147,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 九 路 198 号"
  },
  {
   "id": "P0052",
@@ -1037,7 +1700,20 @@
   "center": [
    114.040964,
    22.534008
-  ]
+  ],
+  "name": "香樟里3栋",
+  "usage": "安置房",
+  "built_year": 2017,
+  "structure": "剪力墙结构",
+  "height_class": "小高层",
+  "floor_height_m": 3.0,
+  "gfa_m2": 32000.0,
+  "land_tenure_years": 70,
+  "green_ratio_pct": 33,
+  "parking_spots": 192,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 五 路 167 号"
  },
  {
   "id": "P0053",
@@ -1057,7 +1733,20 @@
   "center": [
    114.041967,
    22.534038
-  ]
+  ],
+  "name": "翠竹苑1栋",
+  "usage": "普通住宅",
+  "built_year": 2021,
+  "structure": "剪力墙结构",
+  "height_class": "小高层",
+  "floor_height_m": 3.0,
+  "gfa_m2": 50000.0,
+  "land_tenure_years": 70,
+  "green_ratio_pct": 40,
+  "parking_spots": 300,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 四 路 9 号"
  },
  {
   "id": "P0054",
@@ -1077,7 +1766,20 @@
   "center": [
    114.04304,
    22.533994
-  ]
+  ],
+  "name": "梧桐公寓8号楼",
+  "usage": "人才公寓",
+  "built_year": 2009,
+  "structure": "框架结构",
+  "height_class": "多层",
+  "floor_height_m": 3.0,
+  "gfa_m2": 12500.0,
+  "land_tenure_years": 70,
+  "green_ratio_pct": 26,
+  "parking_spots": 75,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 六 路 92 号"
  },
  {
   "id": "P0055",
@@ -1097,7 +1799,20 @@
   "center": [
    114.044036,
    22.533965
-  ]
+  ],
+  "name": "滨江花园10号楼",
+  "usage": "普通住宅",
+  "built_year": 2005,
+  "structure": "框架结构",
+  "height_class": "多层",
+  "floor_height_m": 3.0,
+  "gfa_m2": 12500.0,
+  "land_tenure_years": 70,
+  "green_ratio_pct": 31,
+  "parking_spots": 75,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 四 路 106 号"
  },
  {
   "id": "P0056",
@@ -1117,7 +1832,20 @@
   "center": [
    114.045021,
    22.53402
-  ]
+  ],
+  "name": "星河金融中心A座",
+  "usage": "酒店式公寓",
+  "built_year": 2001,
+  "structure": "框架-核心筒",
+  "height_class": "高层",
+  "floor_height_m": 4.2,
+  "gfa_m2": 89600.0,
+  "land_tenure_years": 40,
+  "green_ratio_pct": 27,
+  "parking_spots": 538,
+  "fire_resistance": "一级",
+  "status": "已建成",
+  "address": "示范区 八 路 155 号"
  },
  {
   "id": "P0057",
@@ -1137,7 +1865,20 @@
   "center": [
    114.045993,
    22.534031
-  ]
+  ],
+  "name": "联东产业园2号厂房",
+  "usage": "仓储物流",
+  "built_year": 2011,
+  "structure": "钢结构",
+  "height_class": "小高层",
+  "floor_height_m": 6.0,
+  "gfa_m2": 8000.0,
+  "land_tenure_years": 50,
+  "green_ratio_pct": 26,
+  "parking_spots": 48,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 一 路 42 号"
  },
  {
   "id": "P0058",
@@ -1157,7 +1898,20 @@
   "center": [
    114.047034,
    22.534019
-  ]
+  ],
+  "name": "光电子产业园7号厂房",
+  "usage": "标准厂房",
+  "built_year": 1997,
+  "structure": "门式钢架",
+  "height_class": "小高层",
+  "floor_height_m": 6.0,
+  "gfa_m2": 8000.0,
+  "land_tenure_years": 50,
+  "green_ratio_pct": 28,
+  "parking_spots": 48,
+  "fire_resistance": "二级",
+  "status": "在建",
+  "address": "示范区 一 路 167 号"
  },
  {
   "id": "P0059",
@@ -1177,7 +1931,20 @@
   "center": [
    114.047961,
    22.533976
-  ]
+  ],
+  "name": "紫荆家园1号楼",
+  "usage": "普通住宅",
+  "built_year": 2008,
+  "structure": "剪力墙结构",
+  "height_class": "多层",
+  "floor_height_m": 3.0,
+  "gfa_m2": 24500.0,
+  "land_tenure_years": 70,
+  "green_ratio_pct": 34,
+  "parking_spots": 147,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 七 路 101 号"
  },
  {
   "id": "P0060",
@@ -1197,7 +1964,20 @@
   "center": [
    114.048969,
    22.534029
-  ]
+  ],
+  "name": "欣达科技园12号仓库",
+  "usage": "研发车间",
+  "built_year": 2007,
+  "structure": "钢结构",
+  "height_class": "小高层",
+  "floor_height_m": 6.0,
+  "gfa_m2": 8000.0,
+  "land_tenure_years": 50,
+  "green_ratio_pct": 45,
+  "parking_spots": 48,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 九 路 80 号"
  },
  {
   "id": "P0061",
@@ -1217,7 +1997,20 @@
   "center": [
    114.030029,
    22.536016
-  ]
+  ],
+  "name": "紫荆家园9号楼",
+  "usage": "安置房",
+  "built_year": 2004,
+  "structure": "剪力墙结构",
+  "height_class": "多层",
+  "floor_height_m": 3.0,
+  "gfa_m2": 8000.0,
+  "land_tenure_years": 70,
+  "green_ratio_pct": 30,
+  "parking_spots": 48,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 三 路 189 号"
  },
  {
   "id": "P0062",
@@ -1237,7 +2030,20 @@
   "center": [
    114.030963,
    22.536006
-  ]
+  ],
+  "name": "紫荆家园9栋",
+  "usage": "安置房",
+  "built_year": 2023,
+  "structure": "剪力墙结构",
+  "height_class": "多层",
+  "floor_height_m": 3.0,
+  "gfa_m2": 12500.0,
+  "land_tenure_years": 70,
+  "green_ratio_pct": 30,
+  "parking_spots": 75,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 六 路 93 号"
  },
  {
   "id": "P0063",
@@ -1257,7 +2063,20 @@
   "center": [
    114.031988,
    22.535952
-  ]
+  ],
+  "name": "翠竹苑5栋",
+  "usage": "人才公寓",
+  "built_year": 2008,
+  "structure": "剪力墙结构",
+  "height_class": "多层",
+  "floor_height_m": 3.0,
+  "gfa_m2": 24500.0,
+  "land_tenure_years": 70,
+  "green_ratio_pct": 26,
+  "parking_spots": 147,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 五 路 105 号"
  },
  {
   "id": "P0064",
@@ -1277,7 +2096,20 @@
   "center": [
    114.032973,
    22.535953
-  ]
+  ],
+  "name": "欣达科技园4号厂房",
+  "usage": "标准厂房",
+  "built_year": 2012,
+  "structure": "钢结构",
+  "height_class": "小高层",
+  "floor_height_m": 6.0,
+  "gfa_m2": 8000.0,
+  "land_tenure_years": 50,
+  "green_ratio_pct": 43,
+  "parking_spots": 48,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 九 路 140 号"
  },
  {
   "id": "P0065",
@@ -1297,7 +2129,20 @@
   "center": [
    114.034019,
    22.536038
-  ]
+  ],
+  "name": "星河金融中心B座",
+  "usage": "购物中心",
+  "built_year": 2022,
+  "structure": "钢结构",
+  "height_class": "小高层",
+  "floor_height_m": 4.2,
+  "gfa_m2": 40500.0,
+  "land_tenure_years": 40,
+  "green_ratio_pct": 41,
+  "parking_spots": 243,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 六 路 132 号"
  },
  {
   "id": "P0066",
@@ -1317,7 +2162,20 @@
   "center": [
    114.035014,
    22.535993
-  ]
+  ],
+  "name": "智造产业园1号厂房",
+  "usage": "标准厂房",
+  "built_year": 2021,
+  "structure": "门式钢架",
+  "height_class": "多层",
+  "floor_height_m": 6.0,
+  "gfa_m2": 4500.0,
+  "land_tenure_years": 50,
+  "green_ratio_pct": 25,
+  "parking_spots": 27,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 一 路 5 号"
  },
  {
   "id": "P0067",
@@ -1337,7 +2195,20 @@
   "center": [
    114.036008,
    22.536013
-  ]
+  ],
+  "name": "财富中心B座",
+  "usage": "商业综合体",
+  "built_year": 1996,
+  "structure": "框架-核心筒",
+  "height_class": "小高层",
+  "floor_height_m": 4.2,
+  "gfa_m2": 24500.0,
+  "land_tenure_years": 40,
+  "green_ratio_pct": 44,
+  "parking_spots": 147,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 七 路 185 号"
  },
  {
   "id": "P0068",
@@ -1357,7 +2228,20 @@
   "center": [
    114.036985,
    22.536049
-  ]
+  ],
+  "name": "紫荆家园5号楼",
+  "usage": "人才公寓",
+  "built_year": 1998,
+  "structure": "剪力墙结构",
+  "height_class": "低层",
+  "floor_height_m": 3.0,
+  "gfa_m2": 4500.0,
+  "land_tenure_years": 70,
+  "green_ratio_pct": 29,
+  "parking_spots": 27,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 五 路 37 号"
  },
  {
   "id": "P0069",
@@ -1377,7 +2261,20 @@
   "center": [
    114.037952,
    22.535953
-  ]
+  ],
+  "name": "星河金融中心C座",
+  "usage": "商业综合体",
+  "built_year": 2011,
+  "structure": "框架-核心筒",
+  "height_class": "小高层",
+  "floor_height_m": 4.2,
+  "gfa_m2": 50000.0,
+  "land_tenure_years": 40,
+  "green_ratio_pct": 27,
+  "parking_spots": 300,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 五 路 193 号"
  },
  {
   "id": "P0070",
@@ -1397,7 +2294,20 @@
   "center": [
    114.038965,
    22.535969
-  ]
+  ],
+  "name": "财富中心B座",
+  "usage": "商业综合体",
+  "built_year": 2003,
+  "structure": "框架-核心筒",
+  "height_class": "高层",
+  "floor_height_m": 4.2,
+  "gfa_m2": 96000.0,
+  "land_tenure_years": 40,
+  "green_ratio_pct": 30,
+  "parking_spots": 576,
+  "fire_resistance": "一级",
+  "status": "已建成",
+  "address": "示范区 九 路 197 号"
  },
  {
   "id": "P0071",
@@ -1417,7 +2327,20 @@
   "center": [
    114.03997,
    22.535978
-  ]
+  ],
+  "name": "云栖雅苑12号楼",
+  "usage": "安置房",
+  "built_year": 2001,
+  "structure": "框架结构",
+  "height_class": "小高层",
+  "floor_height_m": 3.0,
+  "gfa_m2": 40500.0,
+  "land_tenure_years": 70,
+  "green_ratio_pct": 30,
+  "parking_spots": 243,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 四 路 160 号"
  },
  {
   "id": "P0072",
@@ -1437,7 +2360,20 @@
   "center": [
    114.041035,
    22.536008
-  ]
+  ],
+  "name": "财富中心A座",
+  "usage": "酒店式公寓",
+  "built_year": 2005,
+  "structure": "框架-核心筒",
+  "height_class": "小高层",
+  "floor_height_m": 4.2,
+  "gfa_m2": 50000.0,
+  "land_tenure_years": 40,
+  "green_ratio_pct": 37,
+  "parking_spots": 300,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 九 路 79 号"
  },
  {
   "id": "P0073",
@@ -1457,7 +2393,20 @@
   "center": [
    114.041971,
    22.536022
-  ]
+  ],
+  "name": "中环广场A座",
+  "usage": "酒店式公寓",
+  "built_year": 2020,
+  "structure": "框架-核心筒",
+  "height_class": "小高层",
+  "floor_height_m": 4.2,
+  "gfa_m2": 24500.0,
+  "land_tenure_years": 40,
+  "green_ratio_pct": 40,
+  "parking_spots": 147,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 九 路 159 号"
  },
  {
   "id": "P0074",
@@ -1477,7 +2426,20 @@
   "center": [
    114.042973,
    22.536001
-  ]
+  ],
+  "name": "欣达科技园12号厂房",
+  "usage": "研发车间",
+  "built_year": 1999,
+  "structure": "钢结构",
+  "height_class": "小高层",
+  "floor_height_m": 6.0,
+  "gfa_m2": 18000.0,
+  "land_tenure_years": 50,
+  "green_ratio_pct": 36,
+  "parking_spots": 108,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 二 路 184 号"
  },
  {
   "id": "P0075",
@@ -1497,7 +2459,20 @@
   "center": [
    114.043969,
    22.536011
-  ]
+  ],
+  "name": "滨江花园10号楼",
+  "usage": "普通住宅",
+  "built_year": 2012,
+  "structure": "框架结构",
+  "height_class": "小高层",
+  "floor_height_m": 3.0,
+  "gfa_m2": 40500.0,
+  "land_tenure_years": 70,
+  "green_ratio_pct": 37,
+  "parking_spots": 243,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 四 路 194 号"
  },
  {
   "id": "P0076",
@@ -1517,7 +2492,20 @@
   "center": [
    114.04497,
    22.536021
-  ]
+  ],
+  "name": "实验小学",
+  "usage": "医疗卫生",
+  "built_year": 2005,
+  "structure": "框架结构",
+  "height_class": "多层",
+  "floor_height_m": 4.5,
+  "gfa_m2": 8000.0,
+  "land_tenure_years": 50,
+  "green_ratio_pct": 25,
+  "parking_spots": 48,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 三 路 54 号"
  },
  {
   "id": "P0077",
@@ -1537,7 +2525,20 @@
   "center": [
    114.045998,
    22.536032
-  ]
+  ],
+  "name": "智造产业园9号仓库",
+  "usage": "研发车间",
+  "built_year": 2022,
+  "structure": "门式钢架",
+  "height_class": "小高层",
+  "floor_height_m": 6.0,
+  "gfa_m2": 12500.0,
+  "land_tenure_years": 50,
+  "green_ratio_pct": 36,
+  "parking_spots": 75,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 九 路 73 号"
  },
  {
   "id": "P0078",
@@ -1557,7 +2558,20 @@
   "center": [
    114.047027,
    22.536034
-  ]
+  ],
+  "name": "银座大厦B座",
+  "usage": "商业综合体",
+  "built_year": 2016,
+  "structure": "框架-核心筒",
+  "height_class": "小高层",
+  "floor_height_m": 4.2,
+  "gfa_m2": 32000.0,
+  "land_tenure_years": 40,
+  "green_ratio_pct": 38,
+  "parking_spots": 192,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 二 路 61 号"
  },
  {
   "id": "P0079",
@@ -1577,7 +2591,20 @@
   "center": [
    114.048049,
    22.535989
-  ]
+  ],
+  "name": "香樟里3号楼",
+  "usage": "安置房",
+  "built_year": 2002,
+  "structure": "剪力墙结构",
+  "height_class": "小高层",
+  "floor_height_m": 3.0,
+  "gfa_m2": 40500.0,
+  "land_tenure_years": 70,
+  "green_ratio_pct": 36,
+  "parking_spots": 243,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 五 路 103 号"
  },
  {
   "id": "P0080",
@@ -1597,7 +2624,20 @@
   "center": [
    114.049023,
    22.536006
-  ]
+  ],
+  "name": "第一中学",
+  "usage": "医疗卫生",
+  "built_year": 2008,
+  "structure": "框架结构",
+  "height_class": "多层",
+  "floor_height_m": 4.5,
+  "gfa_m2": 4500.0,
+  "land_tenure_years": 50,
+  "green_ratio_pct": 26,
+  "parking_spots": 27,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 八 路 110 号"
  },
  {
   "id": "P0081",
@@ -1617,7 +2657,20 @@
   "center": [
    114.029967,
    22.538033
-  ]
+  ],
+  "name": "中环广场C座",
+  "usage": "商业综合体",
+  "built_year": 2003,
+  "structure": "框架-核心筒",
+  "height_class": "高层",
+  "floor_height_m": 4.2,
+  "gfa_m2": 72000.0,
+  "land_tenure_years": 40,
+  "green_ratio_pct": 33,
+  "parking_spots": 432,
+  "fire_resistance": "一级",
+  "status": "已建成",
+  "address": "示范区 六 路 9 号"
  },
  {
   "id": "P0082",
@@ -1637,7 +2690,20 @@
   "center": [
    114.031004,
    22.537955
-  ]
+  ],
+  "name": "财富中心A座",
+  "usage": "购物中心",
+  "built_year": 2014,
+  "structure": "钢结构",
+  "height_class": "小高层",
+  "floor_height_m": 4.2,
+  "gfa_m2": 24500.0,
+  "land_tenure_years": 40,
+  "green_ratio_pct": 37,
+  "parking_spots": 147,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 一 路 172 号"
  },
  {
   "id": "P0083",
@@ -1657,7 +2723,20 @@
   "center": [
    114.031985,
    22.538006
-  ]
+  ],
+  "name": "星河金融中心C座",
+  "usage": "商业综合体",
+  "built_year": 2014,
+  "structure": "框架-核心筒",
+  "height_class": "小高层",
+  "floor_height_m": 4.2,
+  "gfa_m2": 40500.0,
+  "land_tenure_years": 40,
+  "green_ratio_pct": 41,
+  "parking_spots": 243,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 一 路 57 号"
  },
  {
   "id": "P0084",
@@ -1677,7 +2756,20 @@
   "center": [
    114.03303,
    22.537998
-  ]
+  ],
+  "name": "财富中心A座",
+  "usage": "甲级写字楼",
+  "built_year": 2006,
+  "structure": "钢结构",
+  "height_class": "小高层",
+  "floor_height_m": 4.2,
+  "gfa_m2": 50000.0,
+  "land_tenure_years": 40,
+  "green_ratio_pct": 30,
+  "parking_spots": 300,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 七 路 182 号"
  },
  {
   "id": "P0085",
@@ -1697,7 +2789,20 @@
   "center": [
    114.033961,
    22.537977
-  ]
+  ],
+  "name": "中环广场A座",
+  "usage": "购物中心",
+  "built_year": 2003,
+  "structure": "钢结构",
+  "height_class": "小高层",
+  "floor_height_m": 4.2,
+  "gfa_m2": 50000.0,
+  "land_tenure_years": 40,
+  "green_ratio_pct": 26,
+  "parking_spots": 300,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 一 路 88 号"
  },
  {
   "id": "P0086",
@@ -1717,7 +2822,20 @@
   "center": [
    114.035033,
    22.537993
-  ]
+  ],
+  "name": "滨江花园6栋",
+  "usage": "安置房",
+  "built_year": 2017,
+  "structure": "框架结构",
+  "height_class": "多层",
+  "floor_height_m": 3.0,
+  "gfa_m2": 8000.0,
+  "land_tenure_years": 70,
+  "green_ratio_pct": 39,
+  "parking_spots": 48,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 八 路 10 号"
  },
  {
   "id": "P0087",
@@ -1737,7 +2855,20 @@
   "center": [
    114.035955,
    22.537986
-  ]
+  ],
+  "name": "天汇国际A座",
+  "usage": "甲级写字楼",
+  "built_year": 2008,
+  "structure": "钢结构",
+  "height_class": "小高层",
+  "floor_height_m": 4.2,
+  "gfa_m2": 24500.0,
+  "land_tenure_years": 40,
+  "green_ratio_pct": 29,
+  "parking_spots": 147,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 九 路 134 号"
  },
  {
   "id": "P0088",
@@ -1757,7 +2888,20 @@
   "center": [
    114.036955,
    22.537977
-  ]
+  ],
+  "name": "智造产业园5号仓库",
+  "usage": "仓储物流",
+  "built_year": 2018,
+  "structure": "门式钢架",
+  "height_class": "小高层",
+  "floor_height_m": 6.0,
+  "gfa_m2": 12500.0,
+  "land_tenure_years": 50,
+  "green_ratio_pct": 35,
+  "parking_spots": 75,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 三 路 97 号"
  },
  {
   "id": "P0089",
@@ -1777,7 +2921,20 @@
   "center": [
    114.038017,
    22.537986
-  ]
+  ],
+  "name": "光电子产业园11号仓库",
+  "usage": "仓储物流",
+  "built_year": 1996,
+  "structure": "门式钢架",
+  "height_class": "多层",
+  "floor_height_m": 6.0,
+  "gfa_m2": 4500.0,
+  "land_tenure_years": 50,
+  "green_ratio_pct": 35,
+  "parking_spots": 27,
+  "fire_resistance": "二级",
+  "status": "在建",
+  "address": "示范区 七 路 163 号"
  },
  {
   "id": "P0090",
@@ -1797,7 +2954,20 @@
   "center": [
    114.038977,
    22.538026
-  ]
+  ],
+  "name": "欣达科技园4号厂房",
+  "usage": "标准厂房",
+  "built_year": 2019,
+  "structure": "钢结构",
+  "height_class": "小高层",
+  "floor_height_m": 6.0,
+  "gfa_m2": 12500.0,
+  "land_tenure_years": 50,
+  "green_ratio_pct": 40,
+  "parking_spots": 75,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 七 路 104 号"
  },
  {
   "id": "P0091",
@@ -1817,7 +2987,20 @@
   "center": [
    114.039982,
    22.538017
-  ]
+  ],
+  "name": "时代大厦B座",
+  "usage": "购物中心",
+  "built_year": 2004,
+  "structure": "钢结构",
+  "height_class": "小高层",
+  "floor_height_m": 4.2,
+  "gfa_m2": 60500.0,
+  "land_tenure_years": 40,
+  "green_ratio_pct": 42,
+  "parking_spots": 363,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 二 路 56 号"
  },
  {
   "id": "P0092",
@@ -1837,7 +3020,20 @@
   "center": [
    114.040978,
    22.538003
-  ]
+  ],
+  "name": "银座大厦B座",
+  "usage": "甲级写字楼",
+  "built_year": 2001,
+  "structure": "钢结构",
+  "height_class": "高层",
+  "floor_height_m": 4.2,
+  "gfa_m2": 89600.0,
+  "land_tenure_years": 40,
+  "green_ratio_pct": 38,
+  "parking_spots": 538,
+  "fire_resistance": "一级",
+  "status": "已建成",
+  "address": "示范区 九 路 58 号"
  },
  {
   "id": "P0093",
@@ -1857,7 +3053,20 @@
   "center": [
    114.042031,
    22.537965
-  ]
+  ],
+  "name": "紫荆家园1号楼",
+  "usage": "普通住宅",
+  "built_year": 1999,
+  "structure": "剪力墙结构",
+  "height_class": "小高层",
+  "floor_height_m": 3.0,
+  "gfa_m2": 32000.0,
+  "land_tenure_years": 70,
+  "green_ratio_pct": 31,
+  "parking_spots": 192,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 八 路 157 号"
  },
  {
   "id": "P0094",
@@ -1877,7 +3086,20 @@
   "center": [
    114.043039,
    22.537987
-  ]
+  ],
+  "name": "中环广场B座",
+  "usage": "商业综合体",
+  "built_year": 2018,
+  "structure": "框架-核心筒",
+  "height_class": "小高层",
+  "floor_height_m": 4.2,
+  "gfa_m2": 40500.0,
+  "land_tenure_years": 40,
+  "green_ratio_pct": 26,
+  "parking_spots": 243,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 五 路 117 号"
  },
  {
   "id": "P0095",
@@ -1897,7 +3119,20 @@
   "center": [
    114.043973,
    22.537986
-  ]
+  ],
+  "name": "荔园新村3栋",
+  "usage": "安置房",
+  "built_year": 2019,
+  "structure": "剪力墙结构",
+  "height_class": "小高层",
+  "floor_height_m": 3.0,
+  "gfa_m2": 40500.0,
+  "land_tenure_years": 70,
+  "green_ratio_pct": 36,
+  "parking_spots": 243,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 一 路 43 号"
  },
  {
   "id": "P0096",
@@ -1917,7 +3152,20 @@
   "center": [
    114.044983,
    22.538013
-  ]
+  ],
+  "name": "智造产业园5号仓库",
+  "usage": "仓储物流",
+  "built_year": 2012,
+  "structure": "门式钢架",
+  "height_class": "小高层",
+  "floor_height_m": 6.0,
+  "gfa_m2": 12500.0,
+  "land_tenure_years": 50,
+  "green_ratio_pct": 26,
+  "parking_spots": 75,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 二 路 21 号"
  },
  {
   "id": "P0097",
@@ -1937,7 +3185,20 @@
   "center": [
    114.04598,
    22.537954
-  ]
+  ],
+  "name": "梧桐公寓12号楼",
+  "usage": "安置房",
+  "built_year": 2002,
+  "structure": "框架结构",
+  "height_class": "小高层",
+  "floor_height_m": 3.0,
+  "gfa_m2": 40500.0,
+  "land_tenure_years": 70,
+  "green_ratio_pct": 39,
+  "parking_spots": 243,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 五 路 180 号"
  },
  {
   "id": "P0098",
@@ -1957,7 +3218,20 @@
   "center": [
    114.046957,
    22.537989
-  ]
+  ],
+  "name": "智造产业园9号厂房",
+  "usage": "研发车间",
+  "built_year": 2002,
+  "structure": "门式钢架",
+  "height_class": "多层",
+  "floor_height_m": 6.0,
+  "gfa_m2": 4500.0,
+  "land_tenure_years": 50,
+  "green_ratio_pct": 33,
+  "parking_spots": 27,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 三 路 137 号"
  },
  {
   "id": "P0099",
@@ -1977,7 +3251,20 @@
   "center": [
    114.048036,
    22.538043
-  ]
+  ],
+  "name": "梧桐公寓8栋",
+  "usage": "人才公寓",
+  "built_year": 2007,
+  "structure": "框架结构",
+  "height_class": "低层",
+  "floor_height_m": 3.0,
+  "gfa_m2": 4500.0,
+  "land_tenure_years": 70,
+  "green_ratio_pct": 29,
+  "parking_spots": 27,
+  "fire_resistance": "二级",
+  "status": "在建",
+  "address": "示范区 六 路 108 号"
  },
  {
   "id": "P0100",
@@ -1997,7 +3284,20 @@
   "center": [
    114.048977,
    22.538028
-  ]
+  ],
+  "name": "智造产业园9号厂房",
+  "usage": "研发车间",
+  "built_year": 2015,
+  "structure": "门式钢架",
+  "height_class": "小高层",
+  "floor_height_m": 6.0,
+  "gfa_m2": 18000.0,
+  "land_tenure_years": 50,
+  "green_ratio_pct": 42,
+  "parking_spots": 108,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 四 路 89 号"
  },
  {
   "id": "P0101",
@@ -2017,7 +3317,20 @@
   "center": [
    114.03,
    22.539961
-  ]
+  ],
+  "name": "翠竹苑5栋",
+  "usage": "人才公寓",
+  "built_year": 2015,
+  "structure": "剪力墙结构",
+  "height_class": "小高层",
+  "floor_height_m": 3.0,
+  "gfa_m2": 50000.0,
+  "land_tenure_years": 70,
+  "green_ratio_pct": 26,
+  "parking_spots": 300,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 八 路 65 号"
  },
  {
   "id": "P0102",
@@ -2037,7 +3350,20 @@
   "center": [
    114.030991,
    22.54002
-  ]
+  ],
+  "name": "中环广场A座",
+  "usage": "商业综合体",
+  "built_year": 2011,
+  "structure": "框架-核心筒",
+  "height_class": "小高层",
+  "floor_height_m": 4.2,
+  "gfa_m2": 40500.0,
+  "land_tenure_years": 40,
+  "green_ratio_pct": 26,
+  "parking_spots": 243,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 三 路 157 号"
  },
  {
   "id": "P0103",
@@ -2057,7 +3383,20 @@
   "center": [
    114.032024,
    22.540043
-  ]
+  ],
+  "name": "人民医院",
+  "usage": "行政服务",
+  "built_year": 1999,
+  "structure": "框架结构",
+  "height_class": "小高层",
+  "floor_height_m": 4.5,
+  "gfa_m2": 24500.0,
+  "land_tenure_years": 50,
+  "green_ratio_pct": 34,
+  "parking_spots": 147,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 四 路 160 号"
  },
  {
   "id": "P0104",
@@ -2077,7 +3416,20 @@
   "center": [
    114.033028,
    22.539989
-  ]
+  ],
+  "name": "翠竹苑9号楼",
+  "usage": "安置房",
+  "built_year": 2009,
+  "structure": "剪力墙结构",
+  "height_class": "小高层",
+  "floor_height_m": 3.0,
+  "gfa_m2": 40500.0,
+  "land_tenure_years": 70,
+  "green_ratio_pct": 39,
+  "parking_spots": 243,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 七 路 9 号"
  },
  {
   "id": "P0105",
@@ -2097,7 +3449,20 @@
   "center": [
    114.033979,
    22.539997
-  ]
+  ],
+  "name": "街道服务中心",
+  "usage": "行政服务",
+  "built_year": 2013,
+  "structure": "框架结构",
+  "height_class": "多层",
+  "floor_height_m": 4.5,
+  "gfa_m2": 8000.0,
+  "land_tenure_years": 50,
+  "green_ratio_pct": 37,
+  "parking_spots": 48,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 五 路 68 号"
  },
  {
   "id": "P0106",
@@ -2117,7 +3482,20 @@
   "center": [
    114.035004,
    22.53999
-  ]
+  ],
+  "name": "荔园新村7栋",
+  "usage": "普通住宅",
+  "built_year": 2021,
+  "structure": "剪力墙结构",
+  "height_class": "多层",
+  "floor_height_m": 3.0,
+  "gfa_m2": 24500.0,
+  "land_tenure_years": 70,
+  "green_ratio_pct": 40,
+  "parking_spots": 147,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 六 路 123 号"
  },
  {
   "id": "P0107",
@@ -2137,7 +3515,20 @@
   "center": [
    114.035995,
    22.54004
-  ]
+  ],
+  "name": "滨江花园10号楼",
+  "usage": "普通住宅",
+  "built_year": 2002,
+  "structure": "框架结构",
+  "height_class": "小高层",
+  "floor_height_m": 3.0,
+  "gfa_m2": 32000.0,
+  "land_tenure_years": 70,
+  "green_ratio_pct": 28,
+  "parking_spots": 192,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 六 路 138 号"
  },
  {
   "id": "P0108",
@@ -2157,7 +3548,20 @@
   "center": [
    114.037039,
    22.540023
-  ]
+  ],
+  "name": "香樟里7栋",
+  "usage": "普通住宅",
+  "built_year": 2003,
+  "structure": "剪力墙结构",
+  "height_class": "低层",
+  "floor_height_m": 3.0,
+  "gfa_m2": 4500.0,
+  "land_tenure_years": 70,
+  "green_ratio_pct": 28,
+  "parking_spots": 27,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 三 路 103 号"
  },
  {
   "id": "P0109",
@@ -2177,7 +3581,20 @@
   "center": [
    114.037986,
    22.540021
-  ]
+  ],
+  "name": "梧桐公寓12号楼",
+  "usage": "安置房",
+  "built_year": 2022,
+  "structure": "框架结构",
+  "height_class": "小高层",
+  "floor_height_m": 3.0,
+  "gfa_m2": 50000.0,
+  "land_tenure_years": 70,
+  "green_ratio_pct": 33,
+  "parking_spots": 300,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 五 路 76 号"
  },
  {
   "id": "P0110",
@@ -2197,7 +3614,20 @@
   "center": [
    114.03901,
    22.540009
-  ]
+  ],
+  "name": "财富中心C座",
+  "usage": "甲级写字楼",
+  "built_year": 2006,
+  "structure": "钢结构",
+  "height_class": "小高层",
+  "floor_height_m": 4.2,
+  "gfa_m2": 50000.0,
+  "land_tenure_years": 40,
+  "green_ratio_pct": 44,
+  "parking_spots": 300,
+  "fire_resistance": "二级",
+  "status": "在建",
+  "address": "示范区 四 路 126 号"
  },
  {
   "id": "P0111",
@@ -2217,7 +3647,20 @@
   "center": [
    114.040043,
    22.539986
-  ]
+  ],
+  "name": "云栖雅苑8号楼",
+  "usage": "人才公寓",
+  "built_year": 2002,
+  "structure": "框架结构",
+  "height_class": "小高层",
+  "floor_height_m": 3.0,
+  "gfa_m2": 50000.0,
+  "land_tenure_years": 70,
+  "green_ratio_pct": 38,
+  "parking_spots": 300,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 七 路 192 号"
  },
  {
   "id": "P0112",
@@ -2237,7 +3680,20 @@
   "center": [
    114.041048,
    22.539992
-  ]
+  ],
+  "name": "财富中心A座",
+  "usage": "甲级写字楼",
+  "built_year": 2021,
+  "structure": "钢结构",
+  "height_class": "小高层",
+  "floor_height_m": 4.2,
+  "gfa_m2": 50000.0,
+  "land_tenure_years": 40,
+  "green_ratio_pct": 37,
+  "parking_spots": 300,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 五 路 74 号"
  },
  {
   "id": "P0113",
@@ -2257,7 +3713,20 @@
   "center": [
    114.042015,
    22.540023
-  ]
+  ],
+  "name": "实验小学",
+  "usage": "文化体育",
+  "built_year": 2014,
+  "structure": "框架结构",
+  "height_class": "小高层",
+  "floor_height_m": 4.5,
+  "gfa_m2": 18000.0,
+  "land_tenure_years": 50,
+  "green_ratio_pct": 25,
+  "parking_spots": 108,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 六 路 55 号"
  },
  {
   "id": "P0114",
@@ -2277,7 +3746,20 @@
   "center": [
    114.042983,
    22.540034
-  ]
+  ],
+  "name": "实验小学",
+  "usage": "文化体育",
+  "built_year": 2018,
+  "structure": "框架结构",
+  "height_class": "多层",
+  "floor_height_m": 4.5,
+  "gfa_m2": 12500.0,
+  "land_tenure_years": 50,
+  "green_ratio_pct": 39,
+  "parking_spots": 75,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 二 路 155 号"
  },
  {
   "id": "P0115",
@@ -2297,7 +3779,20 @@
   "center": [
    114.044045,
    22.540042
-  ]
+  ],
+  "name": "紫荆家园9号楼",
+  "usage": "安置房",
+  "built_year": 2024,
+  "structure": "剪力墙结构",
+  "height_class": "多层",
+  "floor_height_m": 3.0,
+  "gfa_m2": 24500.0,
+  "land_tenure_years": 70,
+  "green_ratio_pct": 27,
+  "parking_spots": 147,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 二 路 141 号"
  },
  {
   "id": "P0116",
@@ -2317,7 +3812,20 @@
   "center": [
    114.045,
    22.539996
-  ]
+  ],
+  "name": "光电子产业园7号厂房",
+  "usage": "标准厂房",
+  "built_year": 2012,
+  "structure": "门式钢架",
+  "height_class": "多层",
+  "floor_height_m": 6.0,
+  "gfa_m2": 4500.0,
+  "land_tenure_years": 50,
+  "green_ratio_pct": 43,
+  "parking_spots": 27,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 五 路 131 号"
  },
  {
   "id": "P0117",
@@ -2337,7 +3845,20 @@
   "center": [
    114.045979,
    22.540001
-  ]
+  ],
+  "name": "香樟里11号楼",
+  "usage": "人才公寓",
+  "built_year": 2009,
+  "structure": "剪力墙结构",
+  "height_class": "多层",
+  "floor_height_m": 3.0,
+  "gfa_m2": 8000.0,
+  "land_tenure_years": 70,
+  "green_ratio_pct": 26,
+  "parking_spots": 48,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 五 路 183 号"
  },
  {
   "id": "P0118",
@@ -2357,7 +3878,20 @@
   "center": [
    114.047043,
    22.539994
-  ]
+  ],
+  "name": "中环广场C座",
+  "usage": "甲级写字楼",
+  "built_year": 2015,
+  "structure": "钢结构",
+  "height_class": "小高层",
+  "floor_height_m": 4.2,
+  "gfa_m2": 50000.0,
+  "land_tenure_years": 40,
+  "green_ratio_pct": 40,
+  "parking_spots": 300,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 一 路 10 号"
  },
  {
   "id": "P0119",
@@ -2377,7 +3911,20 @@
   "center": [
    114.048015,
    22.540009
-  ]
+  ],
+  "name": "万象城A座",
+  "usage": "甲级写字楼",
+  "built_year": 2001,
+  "structure": "钢结构",
+  "height_class": "高层",
+  "floor_height_m": 4.2,
+  "gfa_m2": 72000.0,
+  "land_tenure_years": 40,
+  "green_ratio_pct": 32,
+  "parking_spots": 432,
+  "fire_resistance": "一级",
+  "status": "已建成",
+  "address": "示范区 三 路 126 号"
  },
  {
   "id": "P0120",
@@ -2397,7 +3944,20 @@
   "center": [
    114.048961,
    22.539998
-  ]
+  ],
+  "name": "智造产业园5号厂房",
+  "usage": "仓储物流",
+  "built_year": 2023,
+  "structure": "门式钢架",
+  "height_class": "多层",
+  "floor_height_m": 6.0,
+  "gfa_m2": 4500.0,
+  "land_tenure_years": 50,
+  "green_ratio_pct": 44,
+  "parking_spots": 27,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 一 路 77 号"
  },
  {
   "id": "P0121",
@@ -2417,7 +3977,20 @@
   "center": [
    114.030003,
    22.542022
-  ]
+  ],
+  "name": "翠竹苑1栋",
+  "usage": "普通住宅",
+  "built_year": 2021,
+  "structure": "剪力墙结构",
+  "height_class": "低层",
+  "floor_height_m": 3.0,
+  "gfa_m2": 4500.0,
+  "land_tenure_years": 70,
+  "green_ratio_pct": 28,
+  "parking_spots": 27,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 三 路 97 号"
  },
  {
   "id": "P0122",
@@ -2437,7 +4010,20 @@
   "center": [
    114.030958,
    22.541963
-  ]
+  ],
+  "name": "香樟里7号楼",
+  "usage": "普通住宅",
+  "built_year": 2007,
+  "structure": "剪力墙结构",
+  "height_class": "小高层",
+  "floor_height_m": 3.0,
+  "gfa_m2": 40500.0,
+  "land_tenure_years": 70,
+  "green_ratio_pct": 43,
+  "parking_spots": 243,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 二 路 95 号"
  },
  {
   "id": "P0123",
@@ -2457,7 +4043,20 @@
   "center": [
    114.031972,
    22.542037
-  ]
+  ],
+  "name": "滨江花园10栋",
+  "usage": "普通住宅",
+  "built_year": 2001,
+  "structure": "框架结构",
+  "height_class": "小高层",
+  "floor_height_m": 3.0,
+  "gfa_m2": 40500.0,
+  "land_tenure_years": 70,
+  "green_ratio_pct": 43,
+  "parking_spots": 243,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 五 路 90 号"
  },
  {
   "id": "P0124",
@@ -2477,7 +4076,20 @@
   "center": [
    114.032986,
    22.541996
-  ]
+  ],
+  "name": "人民医院",
+  "usage": "医疗卫生",
+  "built_year": 2010,
+  "structure": "框架结构",
+  "height_class": "多层",
+  "floor_height_m": 4.5,
+  "gfa_m2": 4500.0,
+  "land_tenure_years": 50,
+  "green_ratio_pct": 27,
+  "parking_spots": 27,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 七 路 34 号"
  },
  {
   "id": "P0125",
@@ -2497,7 +4109,20 @@
   "center": [
    114.033978,
    22.54196
-  ]
+  ],
+  "name": "智造产业园1号厂房",
+  "usage": "标准厂房",
+  "built_year": 1998,
+  "structure": "门式钢架",
+  "height_class": "小高层",
+  "floor_height_m": 6.0,
+  "gfa_m2": 18000.0,
+  "land_tenure_years": 50,
+  "green_ratio_pct": 37,
+  "parking_spots": 108,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 八 路 173 号"
  },
  {
   "id": "P0126",
@@ -2517,7 +4142,20 @@
   "center": [
    114.034968,
    22.542015
-  ]
+  ],
+  "name": "金桂园10栋",
+  "usage": "普通住宅",
+  "built_year": 2017,
+  "structure": "框架结构",
+  "height_class": "小高层",
+  "floor_height_m": 3.0,
+  "gfa_m2": 50000.0,
+  "land_tenure_years": 70,
+  "green_ratio_pct": 40,
+  "parking_spots": 300,
+  "fire_resistance": "二级",
+  "status": "在建",
+  "address": "示范区 八 路 158 号"
  },
  {
   "id": "P0127",
@@ -2537,7 +4175,20 @@
   "center": [
    114.036037,
    22.541994
-  ]
+  ],
+  "name": "天汇国际B座",
+  "usage": "甲级写字楼",
+  "built_year": 2001,
+  "structure": "钢结构",
+  "height_class": "高层",
+  "floor_height_m": 4.2,
+  "gfa_m2": 83200.0,
+  "land_tenure_years": 40,
+  "green_ratio_pct": 43,
+  "parking_spots": 499,
+  "fire_resistance": "一级",
+  "status": "已建成",
+  "address": "示范区 三 路 38 号"
  },
  {
   "id": "P0128",
@@ -2557,7 +4208,20 @@
   "center": [
    114.036951,
    22.54196
-  ]
+  ],
+  "name": "欣达科技园4号仓库",
+  "usage": "标准厂房",
+  "built_year": 2009,
+  "structure": "钢结构",
+  "height_class": "小高层",
+  "floor_height_m": 6.0,
+  "gfa_m2": 12500.0,
+  "land_tenure_years": 50,
+  "green_ratio_pct": 43,
+  "parking_spots": 75,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 六 路 76 号"
  },
  {
   "id": "P0129",
@@ -2577,7 +4241,20 @@
   "center": [
    114.038003,
    22.54204
-  ]
+  ],
+  "name": "欣达科技园12号厂房",
+  "usage": "研发车间",
+  "built_year": 2007,
+  "structure": "钢结构",
+  "height_class": "多层",
+  "floor_height_m": 6.0,
+  "gfa_m2": 4500.0,
+  "land_tenure_years": 50,
+  "green_ratio_pct": 27,
+  "parking_spots": 27,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 三 路 8 号"
  },
  {
   "id": "P0130",
@@ -2597,7 +4274,20 @@
   "center": [
    114.038966,
    22.542025
-  ]
+  ],
+  "name": "银座大厦A座",
+  "usage": "酒店式公寓",
+  "built_year": 2018,
+  "structure": "框架-核心筒",
+  "height_class": "小高层",
+  "floor_height_m": 4.2,
+  "gfa_m2": 40500.0,
+  "land_tenure_years": 40,
+  "green_ratio_pct": 38,
+  "parking_spots": 243,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 七 路 51 号"
  },
  {
   "id": "P0131",
@@ -2617,7 +4307,20 @@
   "center": [
    114.039968,
    22.541961
-  ]
+  ],
+  "name": "联东产业园6号仓库",
+  "usage": "研发车间",
+  "built_year": 2019,
+  "structure": "钢结构",
+  "height_class": "小高层",
+  "floor_height_m": 6.0,
+  "gfa_m2": 12500.0,
+  "land_tenure_years": 50,
+  "green_ratio_pct": 27,
+  "parking_spots": 75,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 二 路 74 号"
  },
  {
   "id": "P0132",
@@ -2637,7 +4340,20 @@
   "center": [
    114.040976,
    22.541953
-  ]
+  ],
+  "name": "时代大厦B座",
+  "usage": "商业综合体",
+  "built_year": 2023,
+  "structure": "框架-核心筒",
+  "height_class": "小高层",
+  "floor_height_m": 4.2,
+  "gfa_m2": 50000.0,
+  "land_tenure_years": 40,
+  "green_ratio_pct": 42,
+  "parking_spots": 300,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 五 路 21 号"
  },
  {
   "id": "P0133",
@@ -2657,7 +4373,20 @@
   "center": [
    114.042031,
    22.541973
-  ]
+  ],
+  "name": "联东产业园10号仓库",
+  "usage": "标准厂房",
+  "built_year": 2007,
+  "structure": "钢结构",
+  "height_class": "小高层",
+  "floor_height_m": 6.0,
+  "gfa_m2": 18000.0,
+  "land_tenure_years": 50,
+  "green_ratio_pct": 31,
+  "parking_spots": 108,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 二 路 134 号"
  },
  {
   "id": "P0134",
@@ -2677,7 +4406,20 @@
   "center": [
    114.043036,
    22.541975
-  ]
+  ],
+  "name": "人民医院",
+  "usage": "行政服务",
+  "built_year": 2022,
+  "structure": "框架结构",
+  "height_class": "多层",
+  "floor_height_m": 4.5,
+  "gfa_m2": 8000.0,
+  "land_tenure_years": 50,
+  "green_ratio_pct": 41,
+  "parking_spots": 48,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 五 路 180 号"
  },
  {
   "id": "P0135",
@@ -2697,7 +4439,20 @@
   "center": [
    114.04402,
    22.541975
-  ]
+  ],
+  "name": "智造产业园1号仓库",
+  "usage": "标准厂房",
+  "built_year": 2023,
+  "structure": "门式钢架",
+  "height_class": "多层",
+  "floor_height_m": 6.0,
+  "gfa_m2": 4500.0,
+  "land_tenure_years": 50,
+  "green_ratio_pct": 31,
+  "parking_spots": 27,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 三 路 41 号"
  },
  {
   "id": "P0136",
@@ -2717,7 +4472,20 @@
   "center": [
    114.044951,
    22.54205
-  ]
+  ],
+  "name": "万象城A座",
+  "usage": "购物中心",
+  "built_year": 2016,
+  "structure": "钢结构",
+  "height_class": "高层",
+  "floor_height_m": 4.2,
+  "gfa_m2": 72000.0,
+  "land_tenure_years": 40,
+  "green_ratio_pct": 39,
+  "parking_spots": 432,
+  "fire_resistance": "一级",
+  "status": "已建成",
+  "address": "示范区 九 路 108 号"
  },
  {
   "id": "P0137",
@@ -2737,7 +4505,20 @@
   "center": [
    114.04599,
    22.542007
-  ]
+  ],
+  "name": "星河金融中心A座",
+  "usage": "酒店式公寓",
+  "built_year": 2006,
+  "structure": "框架-核心筒",
+  "height_class": "小高层",
+  "floor_height_m": 4.2,
+  "gfa_m2": 32000.0,
+  "land_tenure_years": 40,
+  "green_ratio_pct": 27,
+  "parking_spots": 192,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 六 路 71 号"
  },
  {
   "id": "P0138",
@@ -2757,7 +4538,20 @@
   "center": [
    114.047032,
    22.54203
-  ]
+  ],
+  "name": "星河金融中心B座",
+  "usage": "商业综合体",
+  "built_year": 2018,
+  "structure": "框架-核心筒",
+  "height_class": "高层",
+  "floor_height_m": 4.2,
+  "gfa_m2": 89600.0,
+  "land_tenure_years": 40,
+  "green_ratio_pct": 41,
+  "parking_spots": 538,
+  "fire_resistance": "一级",
+  "status": "已建成",
+  "address": "示范区 二 路 77 号"
  },
  {
   "id": "P0139",
@@ -2777,7 +4571,20 @@
   "center": [
    114.048018,
    22.54203
-  ]
+  ],
+  "name": "金桂园6栋",
+  "usage": "安置房",
+  "built_year": 2000,
+  "structure": "框架结构",
+  "height_class": "多层",
+  "floor_height_m": 3.0,
+  "gfa_m2": 8000.0,
+  "land_tenure_years": 70,
+  "green_ratio_pct": 45,
+  "parking_spots": 48,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 三 路 166 号"
  },
  {
   "id": "P0140",
@@ -2797,7 +4604,20 @@
   "center": [
    114.049028,
    22.542046
-  ]
+  ],
+  "name": "香樟里7号楼",
+  "usage": "普通住宅",
+  "built_year": 2001,
+  "structure": "剪力墙结构",
+  "height_class": "多层",
+  "floor_height_m": 3.0,
+  "gfa_m2": 12500.0,
+  "land_tenure_years": 70,
+  "green_ratio_pct": 28,
+  "parking_spots": 75,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 二 路 103 号"
  },
  {
   "id": "P0141",
@@ -2817,7 +4637,20 @@
   "center": [
    114.03003,
    22.543963
-  ]
+  ],
+  "name": "云栖雅苑4号楼",
+  "usage": "普通住宅",
+  "built_year": 2014,
+  "structure": "框架结构",
+  "height_class": "多层",
+  "floor_height_m": 3.0,
+  "gfa_m2": 18000.0,
+  "land_tenure_years": 70,
+  "green_ratio_pct": 43,
+  "parking_spots": 108,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 三 路 144 号"
  },
  {
   "id": "P0142",
@@ -2837,7 +4670,20 @@
   "center": [
    114.031006,
    22.543988
-  ]
+  ],
+  "name": "光电子产业园3号仓库",
+  "usage": "研发车间",
+  "built_year": 2005,
+  "structure": "门式钢架",
+  "height_class": "小高层",
+  "floor_height_m": 6.0,
+  "gfa_m2": 8000.0,
+  "land_tenure_years": 50,
+  "green_ratio_pct": 39,
+  "parking_spots": 48,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 九 路 3 号"
  },
  {
   "id": "P0143",
@@ -2857,7 +4703,20 @@
   "center": [
    114.032005,
    22.544017
-  ]
+  ],
+  "name": "体育中心",
+  "usage": "教育设施",
+  "built_year": 2007,
+  "structure": "框架结构",
+  "height_class": "多层",
+  "floor_height_m": 4.5,
+  "gfa_m2": 8000.0,
+  "land_tenure_years": 50,
+  "green_ratio_pct": 45,
+  "parking_spots": 48,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 九 路 169 号"
  },
  {
   "id": "P0144",
@@ -2877,7 +4736,20 @@
   "center": [
    114.033042,
    22.544033
-  ]
+  ],
+  "name": "银座大厦A座",
+  "usage": "甲级写字楼",
+  "built_year": 1998,
+  "structure": "钢结构",
+  "height_class": "高层",
+  "floor_height_m": 4.2,
+  "gfa_m2": 72000.0,
+  "land_tenure_years": 40,
+  "green_ratio_pct": 31,
+  "parking_spots": 432,
+  "fire_resistance": "一级",
+  "status": "已建成",
+  "address": "示范区 八 路 18 号"
  },
  {
   "id": "P0145",
@@ -2897,7 +4769,20 @@
   "center": [
    114.03397,
    22.543996
-  ]
+  ],
+  "name": "智造产业园9号厂房",
+  "usage": "研发车间",
+  "built_year": 2022,
+  "structure": "门式钢架",
+  "height_class": "小高层",
+  "floor_height_m": 6.0,
+  "gfa_m2": 12500.0,
+  "land_tenure_years": 50,
+  "green_ratio_pct": 33,
+  "parking_spots": 75,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 二 路 185 号"
  },
  {
   "id": "P0146",
@@ -2917,7 +4802,20 @@
   "center": [
    114.035014,
    22.544017
-  ]
+  ],
+  "name": "荔园新村11号楼",
+  "usage": "人才公寓",
+  "built_year": 2003,
+  "structure": "剪力墙结构",
+  "height_class": "小高层",
+  "floor_height_m": 3.0,
+  "gfa_m2": 32000.0,
+  "land_tenure_years": 70,
+  "green_ratio_pct": 32,
+  "parking_spots": 192,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 三 路 115 号"
  },
  {
   "id": "P0147",
@@ -2937,7 +4835,20 @@
   "center": [
    114.035987,
    22.544041
-  ]
+  ],
+  "name": "紫荆家园5栋",
+  "usage": "人才公寓",
+  "built_year": 1998,
+  "structure": "剪力墙结构",
+  "height_class": "多层",
+  "floor_height_m": 3.0,
+  "gfa_m2": 12500.0,
+  "land_tenure_years": 70,
+  "green_ratio_pct": 41,
+  "parking_spots": 75,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 三 路 13 号"
  },
  {
   "id": "P0148",
@@ -2957,7 +4868,20 @@
   "center": [
    114.036965,
    22.544025
-  ]
+  ],
+  "name": "星河金融中心B座",
+  "usage": "酒店式公寓",
+  "built_year": 2013,
+  "structure": "框架-核心筒",
+  "height_class": "高层",
+  "floor_height_m": 4.2,
+  "gfa_m2": 72000.0,
+  "land_tenure_years": 40,
+  "green_ratio_pct": 34,
+  "parking_spots": 432,
+  "fire_resistance": "一级",
+  "status": "已建成",
+  "address": "示范区 四 路 195 号"
  },
  {
   "id": "P0149",
@@ -2977,7 +4901,20 @@
   "center": [
    114.037969,
    22.54398
-  ]
+  ],
+  "name": "中环广场B座",
+  "usage": "商业综合体",
+  "built_year": 2015,
+  "structure": "框架-核心筒",
+  "height_class": "高层",
+  "floor_height_m": 4.2,
+  "gfa_m2": 83200.0,
+  "land_tenure_years": 40,
+  "green_ratio_pct": 40,
+  "parking_spots": 499,
+  "fire_resistance": "一级",
+  "status": "已建成",
+  "address": "示范区 五 路 1 号"
  },
  {
   "id": "P0150",
@@ -2997,7 +4934,20 @@
   "center": [
    114.038969,
    22.544003
-  ]
+  ],
+  "name": "翠竹苑9号楼",
+  "usage": "安置房",
+  "built_year": 1997,
+  "structure": "剪力墙结构",
+  "height_class": "小高层",
+  "floor_height_m": 3.0,
+  "gfa_m2": 40500.0,
+  "land_tenure_years": 70,
+  "green_ratio_pct": 36,
+  "parking_spots": 243,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 二 路 97 号"
  },
  {
   "id": "P0151",
@@ -3017,7 +4967,20 @@
   "center": [
    114.039975,
    22.544007
-  ]
+  ],
+  "name": "智造产业园9号厂房",
+  "usage": "研发车间",
+  "built_year": 2014,
+  "structure": "门式钢架",
+  "height_class": "多层",
+  "floor_height_m": 6.0,
+  "gfa_m2": 2000.0,
+  "land_tenure_years": 50,
+  "green_ratio_pct": 27,
+  "parking_spots": 12,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 六 路 105 号"
  },
  {
   "id": "P0152",
@@ -3037,7 +5000,20 @@
   "center": [
    114.041035,
    22.543999
-  ]
+  ],
+  "name": "梧桐公寓12号楼",
+  "usage": "安置房",
+  "built_year": 2004,
+  "structure": "框架结构",
+  "height_class": "多层",
+  "floor_height_m": 3.0,
+  "gfa_m2": 12500.0,
+  "land_tenure_years": 70,
+  "green_ratio_pct": 30,
+  "parking_spots": 75,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 九 路 180 号"
  },
  {
   "id": "P0153",
@@ -3057,7 +5033,20 @@
   "center": [
    114.041998,
    22.54398
-  ]
+  ],
+  "name": "星河金融中心B座",
+  "usage": "商业综合体",
+  "built_year": 2010,
+  "structure": "框架-核心筒",
+  "height_class": "小高层",
+  "floor_height_m": 4.2,
+  "gfa_m2": 24500.0,
+  "land_tenure_years": 40,
+  "green_ratio_pct": 34,
+  "parking_spots": 147,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 七 路 97 号"
  },
  {
   "id": "P0154",
@@ -3077,7 +5066,20 @@
   "center": [
    114.043022,
    22.544016
-  ]
+  ],
+  "name": "香樟里7号楼",
+  "usage": "普通住宅",
+  "built_year": 2010,
+  "structure": "剪力墙结构",
+  "height_class": "多层",
+  "floor_height_m": 3.0,
+  "gfa_m2": 8000.0,
+  "land_tenure_years": 70,
+  "green_ratio_pct": 40,
+  "parking_spots": 48,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 九 路 47 号"
  },
  {
   "id": "P0155",
@@ -3097,7 +5099,20 @@
   "center": [
    114.043978,
    22.543971
-  ]
+  ],
+  "name": "体育中心",
+  "usage": "文化体育",
+  "built_year": 1996,
+  "structure": "框架结构",
+  "height_class": "多层",
+  "floor_height_m": 4.5,
+  "gfa_m2": 12500.0,
+  "land_tenure_years": 50,
+  "green_ratio_pct": 38,
+  "parking_spots": 75,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 七 路 51 号"
  },
  {
   "id": "P0156",
@@ -3117,7 +5132,20 @@
   "center": [
    114.044998,
    22.544038
-  ]
+  ],
+  "name": "人民医院",
+  "usage": "教育设施",
+  "built_year": 2012,
+  "structure": "框架结构",
+  "height_class": "小高层",
+  "floor_height_m": 4.5,
+  "gfa_m2": 18000.0,
+  "land_tenure_years": 50,
+  "green_ratio_pct": 34,
+  "parking_spots": 108,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 九 路 157 号"
  },
  {
   "id": "P0157",
@@ -3137,7 +5165,20 @@
   "center": [
    114.045998,
    22.544034
-  ]
+  ],
+  "name": "财富中心A座",
+  "usage": "购物中心",
+  "built_year": 2002,
+  "structure": "钢结构",
+  "height_class": "高层",
+  "floor_height_m": 4.2,
+  "gfa_m2": 83200.0,
+  "land_tenure_years": 40,
+  "green_ratio_pct": 30,
+  "parking_spots": 499,
+  "fire_resistance": "一级",
+  "status": "已建成",
+  "address": "示范区 六 路 100 号"
  },
  {
   "id": "P0158",
@@ -3157,7 +5198,20 @@
   "center": [
    114.047026,
    22.543953
-  ]
+  ],
+  "name": "街道服务中心",
+  "usage": "医疗卫生",
+  "built_year": 1996,
+  "structure": "框架结构",
+  "height_class": "多层",
+  "floor_height_m": 4.5,
+  "gfa_m2": 4500.0,
+  "land_tenure_years": 50,
+  "green_ratio_pct": 30,
+  "parking_spots": 27,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 七 路 58 号"
  },
  {
   "id": "P0159",
@@ -3177,7 +5231,20 @@
   "center": [
    114.047991,
    22.544023
-  ]
+  ],
+  "name": "时代大厦A座",
+  "usage": "购物中心",
+  "built_year": 2012,
+  "structure": "钢结构",
+  "height_class": "高层",
+  "floor_height_m": 4.2,
+  "gfa_m2": 72000.0,
+  "land_tenure_years": 40,
+  "green_ratio_pct": 28,
+  "parking_spots": 432,
+  "fire_resistance": "一级",
+  "status": "已建成",
+  "address": "示范区 四 路 160 号"
  },
  {
   "id": "P0160",
@@ -3197,7 +5264,20 @@
   "center": [
    114.048956,
    22.543993
-  ]
+  ],
+  "name": "星河金融中心C座",
+  "usage": "购物中心",
+  "built_year": 2008,
+  "structure": "钢结构",
+  "height_class": "小高层",
+  "floor_height_m": 4.2,
+  "gfa_m2": 24500.0,
+  "land_tenure_years": 40,
+  "green_ratio_pct": 41,
+  "parking_spots": 147,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 八 路 84 号"
  },
  {
   "id": "P0161",
@@ -3217,7 +5297,20 @@
   "center": [
    114.030007,
    22.545955
-  ]
+  ],
+  "name": "云栖雅苑8栋",
+  "usage": "人才公寓",
+  "built_year": 2014,
+  "structure": "框架结构",
+  "height_class": "多层",
+  "floor_height_m": 3.0,
+  "gfa_m2": 18000.0,
+  "land_tenure_years": 70,
+  "green_ratio_pct": 41,
+  "parking_spots": 108,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 一 路 136 号"
  },
  {
   "id": "P0162",
@@ -3237,7 +5330,20 @@
   "center": [
    114.03097,
    22.546037
-  ]
+  ],
+  "name": "云栖雅苑4号楼",
+  "usage": "普通住宅",
+  "built_year": 2013,
+  "structure": "框架结构",
+  "height_class": "小高层",
+  "floor_height_m": 3.0,
+  "gfa_m2": 32000.0,
+  "land_tenure_years": 70,
+  "green_ratio_pct": 28,
+  "parking_spots": 192,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 三 路 192 号"
  },
  {
   "id": "P0163",
@@ -3257,7 +5363,20 @@
   "center": [
    114.031984,
    22.545967
-  ]
+  ],
+  "name": "银座大厦A座",
+  "usage": "购物中心",
+  "built_year": 1996,
+  "structure": "钢结构",
+  "height_class": "小高层",
+  "floor_height_m": 4.2,
+  "gfa_m2": 40500.0,
+  "land_tenure_years": 40,
+  "green_ratio_pct": 31,
+  "parking_spots": 243,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 六 路 44 号"
  },
  {
   "id": "P0164",
@@ -3277,7 +5396,20 @@
   "center": [
    114.03302,
    22.546024
-  ]
+  ],
+  "name": "文体中心",
+  "usage": "文化体育",
+  "built_year": 2005,
+  "structure": "框架结构",
+  "height_class": "小高层",
+  "floor_height_m": 4.5,
+  "gfa_m2": 24500.0,
+  "land_tenure_years": 50,
+  "green_ratio_pct": 28,
+  "parking_spots": 147,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 六 路 39 号"
  },
  {
   "id": "P0165",
@@ -3297,7 +5429,20 @@
   "center": [
    114.034026,
    22.545983
-  ]
+  ],
+  "name": "云栖雅苑4号楼",
+  "usage": "普通住宅",
+  "built_year": 2004,
+  "structure": "框架结构",
+  "height_class": "多层",
+  "floor_height_m": 3.0,
+  "gfa_m2": 18000.0,
+  "land_tenure_years": 70,
+  "green_ratio_pct": 31,
+  "parking_spots": 108,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 三 路 80 号"
  },
  {
   "id": "P0166",
@@ -3317,7 +5462,20 @@
   "center": [
    114.035044,
    22.545957
-  ]
+  ],
+  "name": "金桂园10号楼",
+  "usage": "普通住宅",
+  "built_year": 2005,
+  "structure": "框架结构",
+  "height_class": "多层",
+  "floor_height_m": 3.0,
+  "gfa_m2": 8000.0,
+  "land_tenure_years": 70,
+  "green_ratio_pct": 31,
+  "parking_spots": 48,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 五 路 22 号"
  },
  {
   "id": "P0167",
@@ -3337,7 +5495,20 @@
   "center": [
    114.035971,
    22.546034
-  ]
+  ],
+  "name": "文体中心",
+  "usage": "行政服务",
+  "built_year": 2019,
+  "structure": "框架结构",
+  "height_class": "多层",
+  "floor_height_m": 4.5,
+  "gfa_m2": 4500.0,
+  "land_tenure_years": 50,
+  "green_ratio_pct": 42,
+  "parking_spots": 27,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 二 路 40 号"
  },
  {
   "id": "P0168",
@@ -3357,7 +5528,20 @@
   "center": [
    114.036976,
    22.545971
-  ]
+  ],
+  "name": "中环广场A座",
+  "usage": "酒店式公寓",
+  "built_year": 2017,
+  "structure": "框架-核心筒",
+  "height_class": "小高层",
+  "floor_height_m": 4.2,
+  "gfa_m2": 24500.0,
+  "land_tenure_years": 40,
+  "green_ratio_pct": 40,
+  "parking_spots": 147,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 一 路 103 号"
  },
  {
   "id": "P0169",
@@ -3377,7 +5561,20 @@
   "center": [
    114.03801,
    22.546038
-  ]
+  ],
+  "name": "智造产业园5号仓库",
+  "usage": "仓储物流",
+  "built_year": 2022,
+  "structure": "门式钢架",
+  "height_class": "小高层",
+  "floor_height_m": 6.0,
+  "gfa_m2": 12500.0,
+  "land_tenure_years": 50,
+  "green_ratio_pct": 29,
+  "parking_spots": 75,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 二 路 177 号"
  },
  {
   "id": "P0170",
@@ -3397,7 +5594,20 @@
   "center": [
    114.039023,
    22.546014
-  ]
+  ],
+  "name": "财富中心C座",
+  "usage": "甲级写字楼",
+  "built_year": 2007,
+  "structure": "钢结构",
+  "height_class": "小高层",
+  "floor_height_m": 4.2,
+  "gfa_m2": 40500.0,
+  "land_tenure_years": 40,
+  "green_ratio_pct": 44,
+  "parking_spots": 243,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 八 路 190 号"
  },
  {
   "id": "P0171",
@@ -3417,7 +5627,20 @@
   "center": [
    114.039979,
    22.546023
-  ]
+  ],
+  "name": "街道服务中心",
+  "usage": "医疗卫生",
+  "built_year": 2001,
+  "structure": "框架结构",
+  "height_class": "小高层",
+  "floor_height_m": 4.5,
+  "gfa_m2": 24500.0,
+  "land_tenure_years": 50,
+  "green_ratio_pct": 44,
+  "parking_spots": 147,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 一 路 150 号"
  },
  {
   "id": "P0172",
@@ -3437,7 +5660,20 @@
   "center": [
    114.040981,
    22.545965
-  ]
+  ],
+  "name": "香樟里3号楼",
+  "usage": "安置房",
+  "built_year": 2005,
+  "structure": "剪力墙结构",
+  "height_class": "小高层",
+  "floor_height_m": 3.0,
+  "gfa_m2": 40500.0,
+  "land_tenure_years": 70,
+  "green_ratio_pct": 30,
+  "parking_spots": 243,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 五 路 135 号"
  },
  {
   "id": "P0173",
@@ -3457,7 +5693,20 @@
   "center": [
    114.041962,
    22.54603
-  ]
+  ],
+  "name": "文体中心",
+  "usage": "文化体育",
+  "built_year": 2015,
+  "structure": "框架结构",
+  "height_class": "小高层",
+  "floor_height_m": 4.5,
+  "gfa_m2": 18000.0,
+  "land_tenure_years": 50,
+  "green_ratio_pct": 28,
+  "parking_spots": 108,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 四 路 115 号"
  },
  {
   "id": "P0174",
@@ -3477,7 +5726,20 @@
   "center": [
    114.042987,
    22.546003
-  ]
+  ],
+  "name": "荔园新村7号楼",
+  "usage": "普通住宅",
+  "built_year": 1997,
+  "structure": "剪力墙结构",
+  "height_class": "低层",
+  "floor_height_m": 3.0,
+  "gfa_m2": 4500.0,
+  "land_tenure_years": 70,
+  "green_ratio_pct": 43,
+  "parking_spots": 27,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 八 路 107 号"
  },
  {
   "id": "P0175",
@@ -3497,7 +5759,20 @@
   "center": [
    114.043987,
    22.545992
-  ]
+  ],
+  "name": "荔园新村7号楼",
+  "usage": "普通住宅",
+  "built_year": 2011,
+  "structure": "剪力墙结构",
+  "height_class": "多层",
+  "floor_height_m": 3.0,
+  "gfa_m2": 24500.0,
+  "land_tenure_years": 70,
+  "green_ratio_pct": 40,
+  "parking_spots": 147,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 七 路 187 号"
  },
  {
   "id": "P0176",
@@ -3517,7 +5792,20 @@
   "center": [
    114.044966,
    22.546007
-  ]
+  ],
+  "name": "联东产业园6号厂房",
+  "usage": "研发车间",
+  "built_year": 2022,
+  "structure": "钢结构",
+  "height_class": "小高层",
+  "floor_height_m": 6.0,
+  "gfa_m2": 18000.0,
+  "land_tenure_years": 50,
+  "green_ratio_pct": 27,
+  "parking_spots": 108,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 八 路 34 号"
  },
  {
   "id": "P0177",
@@ -3537,7 +5825,20 @@
   "center": [
    114.045952,
    22.546026
-  ]
+  ],
+  "name": "人民医院",
+  "usage": "教育设施",
+  "built_year": 2005,
+  "structure": "框架结构",
+  "height_class": "多层",
+  "floor_height_m": 4.5,
+  "gfa_m2": 12500.0,
+  "land_tenure_years": 50,
+  "green_ratio_pct": 27,
+  "parking_spots": 75,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 五 路 25 号"
  },
  {
   "id": "P0178",
@@ -3557,7 +5858,20 @@
   "center": [
    114.046978,
    22.546036
-  ]
+  ],
+  "name": "联东产业园10号仓库",
+  "usage": "标准厂房",
+  "built_year": 2001,
+  "structure": "钢结构",
+  "height_class": "多层",
+  "floor_height_m": 6.0,
+  "gfa_m2": 4500.0,
+  "land_tenure_years": 50,
+  "green_ratio_pct": 28,
+  "parking_spots": 27,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 二 路 158 号"
  },
  {
   "id": "P0179",
@@ -3577,7 +5891,20 @@
   "center": [
    114.047986,
    22.54598
-  ]
+  ],
+  "name": "实验小学",
+  "usage": "文化体育",
+  "built_year": 1999,
+  "structure": "框架结构",
+  "height_class": "多层",
+  "floor_height_m": 4.5,
+  "gfa_m2": 8000.0,
+  "land_tenure_years": 50,
+  "green_ratio_pct": 39,
+  "parking_spots": 48,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 九 路 111 号"
  },
  {
   "id": "P0180",
@@ -3597,7 +5924,20 @@
   "center": [
    114.049049,
    22.545993
-  ]
+  ],
+  "name": "紫荆家园1号楼",
+  "usage": "普通住宅",
+  "built_year": 2001,
+  "structure": "剪力墙结构",
+  "height_class": "多层",
+  "floor_height_m": 3.0,
+  "gfa_m2": 8000.0,
+  "land_tenure_years": 70,
+  "green_ratio_pct": 25,
+  "parking_spots": 48,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 九 路 181 号"
  },
  {
   "id": "P0181",
@@ -3617,7 +5957,20 @@
   "center": [
    114.030032,
    22.547977
-  ]
+  ],
+  "name": "街道服务中心",
+  "usage": "医疗卫生",
+  "built_year": 1997,
+  "structure": "框架结构",
+  "height_class": "多层",
+  "floor_height_m": 4.5,
+  "gfa_m2": 12500.0,
+  "land_tenure_years": 50,
+  "green_ratio_pct": 30,
+  "parking_spots": 75,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 三 路 90 号"
  },
  {
   "id": "P0182",
@@ -3637,7 +5990,20 @@
   "center": [
    114.030951,
    22.54799
-  ]
+  ],
+  "name": "中环广场C座",
+  "usage": "商业综合体",
+  "built_year": 2024,
+  "structure": "框架-核心筒",
+  "height_class": "高层",
+  "floor_height_m": 4.2,
+  "gfa_m2": 96000.0,
+  "land_tenure_years": 40,
+  "green_ratio_pct": 33,
+  "parking_spots": 576,
+  "fire_resistance": "一级",
+  "status": "已建成",
+  "address": "示范区 六 路 197 号"
  },
  {
   "id": "P0183",
@@ -3657,7 +6023,20 @@
   "center": [
    114.032025,
    22.547964
-  ]
+  ],
+  "name": "金桂园2号楼",
+  "usage": "人才公寓",
+  "built_year": 2008,
+  "structure": "框架结构",
+  "height_class": "小高层",
+  "floor_height_m": 3.0,
+  "gfa_m2": 32000.0,
+  "land_tenure_years": 70,
+  "green_ratio_pct": 44,
+  "parking_spots": 192,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 八 路 126 号"
  },
  {
   "id": "P0184",
@@ -3677,7 +6056,20 @@
   "center": [
    114.033037,
    22.547979
-  ]
+  ],
+  "name": "文体中心",
+  "usage": "医疗卫生",
+  "built_year": 2005,
+  "structure": "框架结构",
+  "height_class": "低层",
+  "floor_height_m": 4.5,
+  "gfa_m2": 2000.0,
+  "land_tenure_years": 50,
+  "green_ratio_pct": 28,
+  "parking_spots": 12,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 八 路 38 号"
  },
  {
   "id": "P0185",
@@ -3697,7 +6089,20 @@
   "center": [
    114.034027,
    22.548042
-  ]
+  ],
+  "name": "中环广场A座",
+  "usage": "购物中心",
+  "built_year": 2000,
+  "structure": "钢结构",
+  "height_class": "高层",
+  "floor_height_m": 4.2,
+  "gfa_m2": 83200.0,
+  "land_tenure_years": 40,
+  "green_ratio_pct": 26,
+  "parking_spots": 499,
+  "fire_resistance": "一级",
+  "status": "在建",
+  "address": "示范区 八 路 192 号"
  },
  {
   "id": "P0186",
@@ -3717,7 +6122,20 @@
   "center": [
    114.034962,
    22.547974
-  ]
+  ],
+  "name": "翠竹苑5栋",
+  "usage": "人才公寓",
+  "built_year": 2013,
+  "structure": "剪力墙结构",
+  "height_class": "多层",
+  "floor_height_m": 3.0,
+  "gfa_m2": 18000.0,
+  "land_tenure_years": 70,
+  "green_ratio_pct": 38,
+  "parking_spots": 108,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 八 路 17 号"
  },
  {
   "id": "P0187",
@@ -3737,7 +6155,20 @@
   "center": [
    114.035966,
    22.548047
-  ]
+  ],
+  "name": "翠竹苑1栋",
+  "usage": "普通住宅",
+  "built_year": 2018,
+  "structure": "剪力墙结构",
+  "height_class": "小高层",
+  "floor_height_m": 3.0,
+  "gfa_m2": 32000.0,
+  "land_tenure_years": 70,
+  "green_ratio_pct": 31,
+  "parking_spots": 192,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 六 路 81 号"
  },
  {
   "id": "P0188",
@@ -3757,7 +6188,20 @@
   "center": [
    114.037042,
    22.547994
-  ]
+  ],
+  "name": "紫荆家园1号楼",
+  "usage": "普通住宅",
+  "built_year": 1999,
+  "structure": "剪力墙结构",
+  "height_class": "小高层",
+  "floor_height_m": 3.0,
+  "gfa_m2": 50000.0,
+  "land_tenure_years": 70,
+  "green_ratio_pct": 43,
+  "parking_spots": 300,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 四 路 117 号"
  },
  {
   "id": "P0189",
@@ -3777,7 +6221,20 @@
   "center": [
    114.03799,
    22.548033
-  ]
+  ],
+  "name": "人民医院",
+  "usage": "教育设施",
+  "built_year": 2021,
+  "structure": "框架结构",
+  "height_class": "多层",
+  "floor_height_m": 4.5,
+  "gfa_m2": 4500.0,
+  "land_tenure_years": 50,
+  "green_ratio_pct": 27,
+  "parking_spots": 27,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 四 路 193 号"
  },
  {
   "id": "P0190",
@@ -3797,7 +6254,20 @@
   "center": [
    114.038982,
    22.548018
-  ]
+  ],
+  "name": "智造产业园5号厂房",
+  "usage": "仓储物流",
+  "built_year": 2020,
+  "structure": "门式钢架",
+  "height_class": "小高层",
+  "floor_height_m": 6.0,
+  "gfa_m2": 18000.0,
+  "land_tenure_years": 50,
+  "green_ratio_pct": 29,
+  "parking_spots": 108,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 五 路 9 号"
  },
  {
   "id": "P0191",
@@ -3817,7 +6287,20 @@
   "center": [
    114.040021,
    22.54796
-  ]
+  ],
+  "name": "街道服务中心",
+  "usage": "教育设施",
+  "built_year": 2004,
+  "structure": "框架结构",
+  "height_class": "多层",
+  "floor_height_m": 4.5,
+  "gfa_m2": 12500.0,
+  "land_tenure_years": 50,
+  "green_ratio_pct": 37,
+  "parking_spots": 75,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 一 路 93 号"
  },
  {
   "id": "P0192",
@@ -3837,7 +6320,20 @@
   "center": [
    114.040957,
    22.547992
-  ]
+  ],
+  "name": "欣达科技园12号仓库",
+  "usage": "研发车间",
+  "built_year": 2016,
+  "structure": "钢结构",
+  "height_class": "多层",
+  "floor_height_m": 6.0,
+  "gfa_m2": 2000.0,
+  "land_tenure_years": 50,
+  "green_ratio_pct": 42,
+  "parking_spots": 12,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 三 路 192 号"
  },
  {
   "id": "P0193",
@@ -3857,7 +6353,20 @@
   "center": [
    114.041951,
    22.547975
-  ]
+  ],
+  "name": "滨江花园2号楼",
+  "usage": "人才公寓",
+  "built_year": 2003,
+  "structure": "框架结构",
+  "height_class": "小高层",
+  "floor_height_m": 3.0,
+  "gfa_m2": 40500.0,
+  "land_tenure_years": 70,
+  "green_ratio_pct": 29,
+  "parking_spots": 243,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 五 路 114 号"
  },
  {
   "id": "P0194",
@@ -3877,7 +6386,20 @@
   "center": [
    114.042958,
    22.548038
-  ]
+  ],
+  "name": "光电子产业园11号厂房",
+  "usage": "仓储物流",
+  "built_year": 2012,
+  "structure": "门式钢架",
+  "height_class": "小高层",
+  "floor_height_m": 6.0,
+  "gfa_m2": 8000.0,
+  "land_tenure_years": 50,
+  "green_ratio_pct": 35,
+  "parking_spots": 48,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 三 路 155 号"
  },
  {
   "id": "P0195",
@@ -3897,7 +6419,20 @@
   "center": [
    114.043967,
    22.548032
-  ]
+  ],
+  "name": "星河金融中心A座",
+  "usage": "商业综合体",
+  "built_year": 2016,
+  "structure": "框架-核心筒",
+  "height_class": "高层",
+  "floor_height_m": 4.2,
+  "gfa_m2": 72000.0,
+  "land_tenure_years": 40,
+  "green_ratio_pct": 34,
+  "parking_spots": 432,
+  "fire_resistance": "一级",
+  "status": "已建成",
+  "address": "示范区 六 路 69 号"
  },
  {
   "id": "P0196",
@@ -3917,7 +6452,20 @@
   "center": [
    114.045021,
    22.548039
-  ]
+  ],
+  "name": "文体中心",
+  "usage": "文化体育",
+  "built_year": 2022,
+  "structure": "框架结构",
+  "height_class": "多层",
+  "floor_height_m": 4.5,
+  "gfa_m2": 12500.0,
+  "land_tenure_years": 50,
+  "green_ratio_pct": 35,
+  "parking_spots": 75,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 二 路 139 号"
  },
  {
   "id": "P0197",
@@ -3937,7 +6485,20 @@
   "center": [
    114.045959,
    22.54799
-  ]
+  ],
+  "name": "翠竹苑9栋",
+  "usage": "安置房",
+  "built_year": 2000,
+  "structure": "剪力墙结构",
+  "height_class": "多层",
+  "floor_height_m": 3.0,
+  "gfa_m2": 24500.0,
+  "land_tenure_years": 70,
+  "green_ratio_pct": 42,
+  "parking_spots": 147,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 四 路 73 号"
  },
  {
   "id": "P0198",
@@ -3957,7 +6518,20 @@
   "center": [
    114.047018,
    22.547977
-  ]
+  ],
+  "name": "梧桐公寓4号楼",
+  "usage": "普通住宅",
+  "built_year": 2004,
+  "structure": "框架结构",
+  "height_class": "多层",
+  "floor_height_m": 3.0,
+  "gfa_m2": 18000.0,
+  "land_tenure_years": 70,
+  "green_ratio_pct": 31,
+  "parking_spots": 108,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 三 路 156 号"
  },
  {
   "id": "P0199",
@@ -3977,7 +6551,20 @@
   "center": [
    114.048,
    22.548013
-  ]
+  ],
+  "name": "金桂园10栋",
+  "usage": "普通住宅",
+  "built_year": 2014,
+  "structure": "框架结构",
+  "height_class": "多层",
+  "floor_height_m": 3.0,
+  "gfa_m2": 18000.0,
+  "land_tenure_years": 70,
+  "green_ratio_pct": 37,
+  "parking_spots": 108,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 九 路 118 号"
  },
  {
   "id": "P0200",
@@ -3997,6 +6584,19 @@
   "center": [
    114.049005,
    22.547962
-  ]
+  ],
+  "name": "万象城C座",
+  "usage": "酒店式公寓",
+  "built_year": 2013,
+  "structure": "框架-核心筒",
+  "height_class": "小高层",
+  "floor_height_m": 4.2,
+  "gfa_m2": 50000.0,
+  "land_tenure_years": 40,
+  "green_ratio_pct": 39,
+  "parking_spots": 300,
+  "fire_resistance": "二级",
+  "status": "已建成",
+  "address": "示范区 九 路 151 号"
  }
 ]

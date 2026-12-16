@@ -21,6 +21,9 @@ $PY 01_procedural/make_footprints.py 2>&1 | grep -vE "Warning|to_file|ogr_write"
 
 echo "== 2/5 CityEngine 规则建模 + 导出 glb =="
 cp 01_procedural/rules/building_block.cga 01_procedural/ce_workspace/demo_b/rules/building_block.cga
+# CityEngine 的 texture() 路径相对于工程 assets 目录，不是规则文件目录
+mkdir -p 01_procedural/ce_workspace/demo_b/assets/facades
+cp 01_procedural/rules/textures/*.png 01_procedural/ce_workspace/demo_b/assets/facades/
 bash 01_procedural/ce_workspace/run_ce.sh
 
 echo "== 3/5 拷贝 glb =="
