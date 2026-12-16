@@ -1,0 +1,49 @@
+{
+  "_说明": "规则参数表：用地性质 → 规则模板 + 参数。AI 介入点 ① 就是让 LLM 输出这张表里的参数。",
+  "rules": {
+    "居住": {
+      "template": "residential_slab",
+      "setback_m": 3.0,
+      "roof": "flat_with_parapet",
+      "color": "#c9cdd4",
+      "max_height_m": 100
+    },
+    "商业": {
+      "template": "commercial_tower",
+      "setback_m": 5.0,
+      "roof": "flat",
+      "color": "#b9c6d6",
+      "max_height_m": 200
+    },
+    "工业": {
+      "template": "industrial_shed",
+      "setback_m": 2.0,
+      "roof": "gable",
+      "color": "#cdd2c9",
+      "max_height_m": 45
+    },
+    "公共": {
+      "template": "public_block",
+      "setback_m": 4.0,
+      "roof": "flat",
+      "color": "#d6cfc0",
+      "max_height_m": 60
+    }
+  },
+  "height_rule": "height_m = floors * floor_height_m",
+  "floor_rule": "floors = round(far * 3)",
+  "_待补": [
+    "同一地块多栋时的排布规则",
+    "退线（setback）如何从地块边线向内偏移（当前 offset 在 CGA 里已按模板写死）"
+  ],
+  "_已实现": {
+    "规则文件": "01_procedural/rules/building_block.cga（第二版，12-16）",
+    "模板": {
+      "residential_slab": "offset(-3) → extrude(height_m) → comp(f){top:女儿墙内向 0.5m 高 1.2m | side:墙}",
+      "commercial_tower": "offset(-5) → extrude → split(y){~0.2 裙房 | ~0.8 塔楼内收 2.5m} → 塔顶女儿墙 1.5m",
+      "industrial_shed": "offset(-2) → extrude → comp(f){top: roofGable(14) | side:墙}",
+      "public_block": "offset(-4) → extrude → comp(f){top: offset(1.0) 外挑 + extrude(0.6)}"
+    },
+    "验收": "05_qa/inspect_glb.py：50874 三角 / 10 材质 / 工业屋面 800 个斜面三角（倾角 14°）"
+  }
+}

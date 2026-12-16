@@ -1,0 +1,37 @@
+# 数据与产物（可由脚本重跑）
+data/*.csv
+!data/points.sample.csv
+models/
+tiles/
+*.glb
+*.obj
+*.mtl
+*.fbx
+
+# 补面中间产物（make_footprints.py 重跑即可）
+01_procedural/data/*.shp
+01_procedural/data/*.shx
+01_procedural/data/*.dbf
+01_procedural/data/*.prj
+01_procedural/data/*.cpg
+
+# CityEngine 工作区：ESRI.lib 是 CE 自带标准库（约 750 MB），不是我们的东西
+01_procedural/ce_workspace/*
+!01_procedural/ce_workspace/startup.py
+!01_procedural/ce_workspace/run_ce.sh
+
+# 空三缓存
+02_recon/cache/
+02_recon/MeshroomCache/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# 系统
+.DS_Store
+Thumbs.db
+
+# QGIS 图层元数据（打开图层时自动生成）
+*.qmd

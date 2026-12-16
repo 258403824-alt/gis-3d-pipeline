@@ -1,0 +1,86 @@
+/* building_block.cga — 四类用地体块规则（第二版：分模板造型）
+   输入：footprints.shp 的 use_code(R/C/I/P) / floors / height_m
+   参数镜像 rules/building_rules.json：
+     居住 residential_slab   setback 3.0  flat_with_parapet  #c9cdd4
+     商业 commercial_tower   setback 5.0  flat               #b9c6d6
+     工业 industrial_shed    setback 2.0  gable              #cdd2c9
+     公共 public_block       setback 4.0  flat               #d6cfc0
+   注意：CityEngine 读 DBF 中文会乱码，分支一律比 use_code；CGA 函数式
+   getColor(t)=case ... 在 CE 2025 编译不过，用规则里的 case 分支代替。
+*/
+
+attr use_code = "R"
+attr floors = 1
+attr height_m = 10
+
+@StartRule
+Footprint -->
+    case use_code == "C": Commercial
+    case use_code == "I": Industrial
+    case use_code == "P": Public
+    else: Residential
+
+// ---------------- 居住：退线 3m，平屋顶 + 女儿墙 ----------------
+Residential -->
+    offset(-3.0)
+    extrude(height_m)
+    color("#c9cdd4")
+    comp(f) { top: ParapetRoof | side: WallRes | bottom: Bottom }
+
+ParapetRoof -->
+    offset(-0.5)
+    extrude(1.2)
+    color("#b4b9c0")
+
+// ---------------- 商业：退线 5m，裙房 20% + 塔楼内收 ----------------
+Commercial -->
+    offset(-5.0)
+    extrude(height_m)
+    split(y) { ~0.2 : Podium | ~0.8 : Tower }
+
+Podium -->
+    color("#aebccd")
+    comp(f) { top: PodiumRoof | side: WallCom | bottom: Bottom }
+
+PodiumRoof -->
+    color("#95a6bb")
+
+Tower -->
+    offset(-2.5)
+    color("#b9c6d6")
+    comp(f) { top: TowerRoof | side: WallCom | bottom: Bottom }
+
+TowerRoof -->
+    offset(-0.6)
+    extrude(1.5)
+    color("#a3b2c6")
+
+// ---------------- 工业：退线 2m，双坡屋顶 ----------------
+Industrial -->
+    offset(-2.0)
+    color("#cdd2c9")
+    extrude(height_m)
+    comp(f) { top: Gable | side: WallInd | bottom: Bottom }
+
+Gable -->
+    roofGable(14)
+    color("#c2c8bd")
+
+// ---------------- 公共：退线 4m，平顶 + 挑檐 ----------------
+Public -->
+    offset(-4.0)
+    extrude(height_m)
+    color("#d6cfc0")
+    comp(f) { top: PublicRoof | side: WallPub | bottom: Bottom }
+
+PublicRoof -->
+    offset(1.0)
+    extrude(0.6)
+    color("#c7bfa8")
+
+// ---------------- 通用面处理 ----------------
+WallRes --> color("#c9cdd4")
+WallCom --> color("#b9c6d6")
+WallInd --> color("#cdd2c9")
+WallPub --> color("#d6cfc0")
+Bottom --> color("#8a8f96")

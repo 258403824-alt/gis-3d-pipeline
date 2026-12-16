@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>三维成果上线 · 配准与属性</title>
+<link href="https://cdn.jsdelivr.net/npm/cesium@latest/Build/Cesium/Widgets/widgets.css" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/cesium@latest/Build/Cesium/Cesium.js"></script>
+<style>
+  html, body, #cesiumContainer { width: 100%; height: 100%; margin: 0; overflow: hidden; }
+  #hud {
+    position: absolute; left: 12px; top: 12px; z-index: 9;
+    background: rgba(255,255,255,.94); border-left: 3px solid #1B3A5C;
+    padding: 10px 14px; font: 12px/1.6 "Microsoft YaHei", sans-serif;
+    color: #16202B; box-shadow: 0 2px 10px rgba(0,0,0,.12); max-width: 320px;
+  }
+  #hud b { color: #1B3A5C; }
+  #hud .tip { color: #8A94A0; font-size: 11px; }
+  #err {
+    position: absolute; left: 50%; top: 50%; transform: translate(-50%,-50%);
+    z-index: 10; display: none; background: #fff; border: 1px solid #E3C1C1;
+    padding: 16px 20px; font: 13px/1.7 "Microsoft YaHei"; color: #8a2b2b; max-width: 460px;
+  }
+</style>
+</head>
+<body>
+<div id="cesiumContainer"></div>
+<div id="hud">
+  <b>三维成果上线</b><br>
+  经纬度 <span id="pos">-</span><br>
+  点击模型查看属性
+  <div class="tip" id="tip"></div>
+</div>
+<div id="err"></div>
+
+<script>
+// ============ ★ 配准配置：飘不飘就看这里 ============
+const CONFIG = {
+  lon: 114.039468,      // 拍摄点或地块中心经度
+  lat: 22.539009,       // 纬度
+  height: 0,            // 离地高度（米）
+  heading: 0,           // 模型朝向（度，顺时针）
+  georeferenced: true,  // 切片自带坐标（3d-tiles-tools 生成）→ true；模型无坐标（摄影测量）→ false
+  tilesetUrl: './tiles/tileset.json'
+};
+
+// 底图：高德影像（免密钥、国内可达）。有天地图 tk 可换成注释那行，影像更清
+const amapProvider = new Cesium.UrlTemplateImageryProvider({
+  url: 'https://webst0{s}.is.autonavi.com/appmaptile?style=6&x={x}&y={y}&z={z}',
+  subdomains: ['1', '2', '3', '4'],
+  maximumLevel: 18,
+  credit: '高德'
+});
+
+const viewer = new Cesium.Viewer('cesiumContainer', {
+  baseLayer: false,
+  baseLayerPicker: false, animation: false, timeline: false,
+  geocoder: false, homeButton: false, sceneModePicker: false, navigationHelpButton: false
+});
+viewer.imageryLayers.addImageryProvider(amapProvider);
+viewer.scene.globe.baseColor = Cesium.Color.fromCssColorString('#1b2b34');
+
+// 初始视角：直接落到 CONFIG 那个点（不落的话地球在 2 万公里外，屏幕是黑的）
+viewer.camera.setView({
+  destination: Cesium.Cartesian3.fromDegrees(CONFIG.lon, CONFIG.lat, 900),
+  orientation: {
+    heading: Cesium.Math.toRadians(CONFIG.heading),
+    pitch: Cesium.Math.toRadians(-45),
+    roll: 0
+  }
+});
+
+document.getElementById('pos').textContent = CONFIG.lon.toFixed(5) + ', ' + CONFIG.lat.toFixed(5);
+document.getElementById('tip').textContent = CONFIG.georeferenced
+  ? '切片自带坐标（tileset transform），页面不再套模型矩阵'
+  : '模型本身不含坐标，位置由下方 CONFIG 决定';
+
+// 建筑属性清单（01_procedural/models.json 的副本，放 04_web/data/）
+let BLDGS = [];
+fetch('./data/models.json').then(r => r.json()).then(rows => { BLDGS = rows; }).catch(() => {});
+
+// 经纬度落在哪栋的 bbox 里（建筑是竖向棱柱，点顶面/立面的落点 xy 都在基底范围内）
+function findBuilding(lon, lat) {
+  let best = null, bestD = Infinity;
+  const pad = 1e-6;                       // ≈0.1 m 容差
+  for (const b of BLDGS) {
+    const [x0, y0, x1, y1] = b.bbox;
+    if (lon >= x0 - pad && lon <= x1 + pad && lat >= y0 - pad && lat <= y1 + pad) {
+      const d = Math.hypot(lon - (x0 + x1) / 2, lat - (y0 + y1) / 2);
+      if (d < bestD) { bestD = d; best = b; }
+    }
+  }
+  return best;
+}
+
+function showBuilding(b, lon, lat) {
+  const hud = document.getElementById('hud');
+  if (!b) {
+    hud.innerHTML = '<b>三维成果上线</b><br>这个位置没有建筑<br><span class="tip">' +
+                    lon.toFixed(6) + ', ' + lat.toFixed(6) + '</span>';
+    return;
+  }
+  hud.innerHTML = '<b>建筑属性</b><br>' +
+    '编号 <b>' + b.id + '</b><br>' +
+    '用地 ' + b.use_type + '（' + b.use_code + '）<br>' +
+    '层数 ' + b.floors + '｜高度 ' + b.height_m + ' m<br>' +
+    '基底 ' + b.footprint_area_m2 + ' m²｜容积率 ' + b.far + '<br>' +
+    '<span class="tip">点击处 ' + lon.toFixed(6) + ', ' + lat.toFixed(6) + '</span>';
+}
+
+async function loadTileset() {
+  try {
+    const tileset = await Cesium.Cesium3DTileset.fromUrl(CONFIG.tilesetUrl);
+    // 只对"没有坐标"的模型（摄影测量 glTF）套模型矩阵；切片自带坐标时再套一次会偏移
+    if (!CONFIG.georeferenced) {
+      const pos = Cesium.Cartesian3.fromDegrees(CONFIG.lon, CONFIG.lat, CONFIG.height);
+      const hpr = new Cesium.HeadingPitchRoll(Cesium.Math.toRadians(CONFIG.heading), 0, 0);
+      tileset.modelMatrix = Cesium.Transforms.headingPitchRollToFixedFrame(pos, hpr);
+    }
+    viewer.scene.primitives.add(tileset);
+    await viewer.zoomTo(tileset);
+    viewer.zoomTo(tileset, new Cesium.HeadingPitchRange(0, -0.45, 2000));
+
+    // 点击弹属性：切片是单一 glb，没有逐栋属性 → 用拾取点的经纬度去 models.json 里查落在哪栋
+    const handler = new Cesium.ScreenSpaceEventHandler(viewer.scene.canvas);
+    handler.setInputAction(function (movement) {
+      const picked = viewer.scene.pick(movement.position);
+      if (!Cesium.defined(picked)) return;
+      // 切片自带逐栋属性（batch table）时直接用它
+      if (picked instanceof Cesium.Cesium3DTileFeature && picked.getPropertyIds().length) {
+        const rows = picked.getPropertyIds().map(n => `<b>${n}</b>：${picked.getProperty(n)}`);
+        document.getElementById('hud').innerHTML = '<b>模型属性</b><br>' + rows.join('<br>');
+        return;
+      }
+      let cart = viewer.scene.pickPosition(movement.position);
+      if (!Cesium.defined(cart)) cart = viewer.camera.pickEllipsoid(movement.position);
+      if (!Cesium.defined(cart)) return;
+      const cg = Cesium.Cartographic.fromCartesian(cart);
+      const lon = Cesium.Math.toDegrees(cg.longitude), lat = Cesium.Math.toDegrees(cg.latitude);
+      showBuilding(findBuilding(lon, lat), lon, lat);
+    }, Cesium.ScreenSpaceEventType.LEFT_CLICK);
+  } catch (e) {
+    const el = document.getElementById('err');
+    el.style.display = 'block';
+    el.innerHTML = '<b>还没加载到三维成果</b><br>把切片产物放到 <code>04_web/tiles/tileset.json</code>，'
+                 + '或改 CONFIG.tilesetUrl 指向你的路径。<br><span style="color:#8A94A0">'
+                 + String(e.message || e) + '</span>';
+  }
+}
+loadTileset();
+</script>
+</body>
+</html>
