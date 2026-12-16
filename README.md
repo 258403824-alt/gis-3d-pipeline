@@ -65,6 +65,7 @@ cd 04_web && python -m http.server 8080
 第三版：每栋基底 0.25 m 台座；立面用 4 张可平铺立面贴图（居住 / 商业 / 工业 / 公共，按层高换算贴图高度平铺）；Cesium 页面开了光照和阴影。
 
 > 贴图是自制的 1024×1024 可平铺立面图，放在 `01_procedural/rules/textures/`（CityEngine 的 `texture()` 路径相对工程 `assets/` 目录，一键脚本会自动拷到 `ce_workspace/demo_b/assets/facades/`）。
+> 贴图比例做过归一：原图里居住窗带只占贴图高度 18%、公共暗色玻璃占 75%，直接按层平铺窗户会变细线；`textures/normalize_textures.py` 把居住窗带拉到 40%、公共玻璃压到 45%（原图在 `textures/orig/`）。
 
 ## 截图
 
