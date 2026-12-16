@@ -8,6 +8,8 @@ ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 cd "$ROOT"
 REPO="$(git remote get-url github)"
 CRED="${GIT_CRED_FILE:-D:/hermes/.git-credentials}"
+GIT_USER="$(git config user.name)"
+GIT_EMAIL="$(git config user.email)"
 
 TMP="$(mktemp -d)"
 trap 'rm -rf "$TMP"' EXIT
@@ -17,8 +19,7 @@ touch "$TMP/.nojekyll"
 cd "$TMP"
 git init -q -b gh-pages
 git add -A -f
-git -c user.name="$(git -C "$ROOT" config user.name)" \
-    -c user.email="$(git -C "$ROOT" config user.email)" \
+git -c user.name="$GIT_USER" -c user.email="$GIT_EMAIL" \
     commit -q -m "publish: $(date '+%Y-%m-%d %H:%M')"
 git -c credential.helper="store --file=$CRED" push -f "$REPO" HEAD:refs/heads/gh-pages
 echo "已发布 04_web/ → gh-pages（$REPO）"
