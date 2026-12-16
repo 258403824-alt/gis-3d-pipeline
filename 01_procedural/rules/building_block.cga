@@ -1,10 +1,13 @@
-/* building_block.cga — 四类用地体块规则（第二版：分模板造型）
+/* building_block.cga — 四类用地体块规则（第三版：场地硬化 + 逐层分带）
    输入：footprints.shp 的 use_code(R/C/I/P) / floors / height_m
    参数镜像 rules/building_rules.json：
      居住 residential_slab   setback 3.0  flat_with_parapet  #c9cdd4
      商业 commercial_tower   setback 5.0  flat               #b9c6d6
      工业 industrial_shed    setback 2.0  gable              #cdd2c9
      公共 public_block       setback 4.0  flat               #d6cfc0
+   第三版新增：
+     ① 每栋脚下 2 m 宽 × 0.25 m 高的场地硬化（Footprint → 台座 → Site 还原原轮廓）
+     ② 立面按 height_m/floors 逐层 split(y) 分带，每层下段墙裙 + 上段窗带
    注意：CityEngine 读 DBF 中文会乱码，分支一律比 use_code；CGA 函数式
    getColor(t)=case ... 在 CE 2025 编译不过，用规则里的 case 分支代替。
 */
@@ -15,6 +18,17 @@ attr height_m = 10
 
 @StartRule
 Footprint -->
+    extrude(0.25)
+    color("#b9b6ae")
+    comp(f) { top: Site | side: Curb | bottom: Bottom }
+
+Curb --> color("#a9a69e")
+
+// ---------------- 台座顶面 = 原基底边界，按用地性质分模板 ----------------
+Site -->
+    UseTemplate
+
+UseTemplate -->
     case use_code == "C": Commercial
     case use_code == "I": Industrial
     case use_code == "P": Public
@@ -78,9 +92,25 @@ PublicRoof -->
     extrude(0.6)
     color("#c7bfa8")
 
+// ---------------- 墙面：按层高分带（下段墙裙 + 上段窗带） ----------------
+WallRes --> split(y) { ~(height_m / max(floors, 1)) : BandRes }*
+WallCom --> split(y) { ~(height_m / max(floors, 1)) : BandCom }*
+WallInd --> split(y) { ~(height_m / max(floors, 1)) : BandInd }*
+WallPub --> split(y) { ~(height_m / max(floors, 1)) : BandPub }*
+
+BandRes --> split(y) { 0.52 : SpandrelRes | 0.48 : WinRes }
+BandCom --> split(y) { 0.45 : SpandrelCom | 0.55 : WinCom }
+BandInd --> split(y) { 0.68 : SpandrelInd | 0.32 : WinInd }
+BandPub --> split(y) { 0.55 : SpandrelPub | 0.45 : WinPub }
+
+SpandrelRes --> color("#c9cdd4")
+WinRes --> color("#8494a8")
+SpandrelCom --> color("#b9c6d6")
+WinCom --> color("#5f7f9e")
+SpandrelInd --> color("#cdd2c9")
+WinInd --> color("#9fb0bd")
+SpandrelPub --> color("#d6cfc0")
+WinPub --> color("#93a3b3")
+
 // ---------------- 通用面处理 ----------------
-WallRes --> color("#c9cdd4")
-WallCom --> color("#b9c6d6")
-WallInd --> color("#cdd2c9")
-WallPub --> color("#d6cfc0")
 Bottom --> color("#8a8f96")

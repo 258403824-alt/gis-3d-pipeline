@@ -15,6 +15,16 @@
   }
   #hud b { color: #1B3A5C; }
   #hud .tip { color: #8A94A0; font-size: 11px; }
+  #legend {
+    position: absolute; left: 12px; bottom: 12px; z-index: 9;
+    background: rgba(255,255,255,.94); border-left: 3px solid #1B3A5C;
+    padding: 8px 12px; font: 12px/1.7 "Microsoft YaHei", sans-serif;
+    color: #16202B; box-shadow: 0 2px 10px rgba(0,0,0,.12);
+  }
+  #legend b { color: #1B3A5C; }
+  #legend .row { display: flex; align-items: center; gap: 6px; white-space: nowrap; }
+  #legend .sw { display: inline-block; width: 14px; height: 10px; border: 1px solid rgba(0,0,0,.18); }
+  #legend .tip { color: #8A94A0; font-size: 11px; margin-top: 2px; max-width: 210px; }
   #err {
     position: absolute; left: 50%; top: 50%; transform: translate(-50%,-50%);
     z-index: 10; display: none; background: #fff; border: 1px solid #E3C1C1;
@@ -29,6 +39,14 @@
   经纬度 <span id="pos">-</span><br>
   点击模型查看属性
   <div class="tip" id="tip"></div>
+</div>
+<div id="legend">
+  <b>用地性质</b>
+  <div class="row"><i class="sw" style="background:#c9cdd4"></i>居住（R）</div>
+  <div class="row"><i class="sw" style="background:#b9c6d6"></i>商业（C）</div>
+  <div class="row"><i class="sw" style="background:#cdd2c9"></i>工业（I）</div>
+  <div class="row"><i class="sw" style="background:#d6cfc0"></i>公共（P）</div>
+  <div class="tip">每栋基底 0.25 m 台座；立面按层高分带（下墙裙、上窗带）；上午光照 + 阴影</div>
 </div>
 <div id="err"></div>
 
@@ -58,6 +76,14 @@ const viewer = new Cesium.Viewer('cesiumContainer', {
 });
 viewer.imageryLayers.addImageryProvider(amapProvider);
 viewer.scene.globe.baseColor = Cesium.Color.fromCssColorString('#1b2b34');
+
+// 光影：固定一个上午的太阳位置（按当地经度 114°E 调的 UTC 时间），开光照 + 阴影
+// 实测：Cesium 3D Tiles 阴影能正常渲染（viewer.shadows + tileset.shadows）；
+// 页面首次加载后要等 tileset 与影像瓦片都到位，画面才会亮起来，别在头几秒判「黑屏」
+viewer.scene.globe.enableLighting = true;
+viewer.clock.shouldAnimate = false;
+viewer.clock.currentTime = Cesium.JulianDate.fromIso8601('2026-06-21T02:20:00Z');
+viewer.shadows = true;
 
 // 初始视角：直接落到 CONFIG 那个点（不落的话地球在 2 万公里外，屏幕是黑的）
 viewer.camera.setView({
@@ -116,9 +142,10 @@ async function loadTileset() {
       const hpr = new Cesium.HeadingPitchRoll(Cesium.Math.toRadians(CONFIG.heading), 0, 0);
       tileset.modelMatrix = Cesium.Transforms.headingPitchRollToFixedFrame(pos, hpr);
     }
+    tileset.shadows = Cesium.ShadowMode.ENABLED;
     viewer.scene.primitives.add(tileset);
     await viewer.zoomTo(tileset);
-    viewer.zoomTo(tileset, new Cesium.HeadingPitchRange(0, -0.45, 2000));
+    viewer.zoomTo(tileset, new Cesium.HeadingPitchRange(Cesium.Math.toRadians(35), Cesium.Math.toRadians(-32), 1400));
 
     // 点击弹属性：切片是单一 glb，没有逐栋属性 → 用拾取点的经纬度去 models.json 里查落在哪栋
     const handler = new Cesium.ScreenSpaceEventHandler(viewer.scene.canvas);

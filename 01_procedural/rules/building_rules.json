@@ -37,13 +37,19 @@
     "退线（setback）如何从地块边线向内偏移（当前 offset 在 CGA 里已按模板写死）"
   ],
   "_已实现": {
-    "规则文件": "01_procedural/rules/building_block.cga（第二版，12-16）",
+    "规则文件": "01_procedural/rules/building_block.cga（第三版，12-16）",
     "模板": {
       "residential_slab": "offset(-3) → extrude(height_m) → comp(f){top:女儿墙内向 0.5m 高 1.2m | side:墙}",
       "commercial_tower": "offset(-5) → extrude → split(y){~0.2 裙房 | ~0.8 塔楼内收 2.5m} → 塔顶女儿墙 1.5m",
       "industrial_shed": "offset(-2) → extrude → comp(f){top: roofGable(14) | side:墙}",
       "public_block": "offset(-4) → extrude → comp(f){top: offset(1.0) 外挑 + extrude(0.6)}"
     },
-    "验收": "05_qa/inspect_glb.py：50874 三角 / 10 材质 / 工业屋面 800 个斜面三角（倾角 14°）"
+    "验收": "05_qa/inspect_glb.py：73508 三角 / 15 材质 / 包围盒 Y 0~64.8（含台座与逐层分带）；工业屋面 800 个斜面三角",
+    "第三版新增": [
+      "基底 0.25 m 台座（Footprint → extrude(0.25) → comp(f){top: Site|side: Curb}）",
+      "立面按 height_m/floors 逐层 split(y) 分带：下段墙裙 + 上段窗带（窗色 R#8494a8 C#5f7f9e I#9fb0bd P#93a3b3）",
+      "CGA 里 case 只能做规则的整个 body：前面加了 offset() 就走 else（Footprint→offset→case 编译失败静默回退 400 面）",
+      "注意：offset(正数) 会翻转向量方向，后续 extrude 变成向下——所以台座用 extrude(0.25) 直接从原基底起，不做正向 offset"
+    ]
   }
 }
